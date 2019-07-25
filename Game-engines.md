@@ -16,6 +16,7 @@ Great list of potential candidates: https://osgameclones.com/
 [ioquake3](https://github.com/ioquake/ioq3) | [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/) | GPLv2 | NO |
 [q3e](https://github.com/ec-/Quake3e) | [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/) | GPLv2 | ??? |
 [JA2 Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) | [12370](https://steamdb.info/app/12370/), [545210](https://steamdb.info/app/545210/) | [Public Domain/SFI-SCLA](https://github.com/ja2-stracciatella/ja2-stracciatella#license) | ??? | JA2: UB doesn't work.
+[openage](https://github.com/SFTtech/openage) | [221380](https://store.steampowered.com/app/221380) [356500](https://store.steampowered.com/app/356500) | GPLv3 | ?? | 
 [OpenJK](https://github.com/JACoders/OpenJK) | [6020](https://steamdb.info/app/6020/), [6030](https://steamdb.info/app/6030/) | GPLv3 | NO |
 [OpenMW](https://github.com/OpenMW/openmw) | [22320](https://steamdb.info/app/22320/) | [GPLv3](https://github.com/OpenMW/openmw/blob/master/LICENSE) | ??? |
 [OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | [285330](https://steamdb.info/app/285330/) | [GPLv3](https://github.com/OpenRCT2/OpenRCT2/blob/develop/licence.txt) | ??? |
