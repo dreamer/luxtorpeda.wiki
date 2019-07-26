@@ -14,6 +14,7 @@ Great list of potential candidates: https://osgameclones.com/
 [Cortex Command](https://github.com/DataRealms/CCOSS) | [209670](https://store.steampowered.com/app/209670) | AGPLv3 |  ??? |
 [dhewm3](https://github.com/dhewm/dhewm3) | [9050](https://store.steampowered.com/app/9050/) | GPLv3 | ??? |
 [dxx-rebirth](https://github.com/dxx-rebirth/dxx-rebirth/) | [273570](https://steamdb.info/app/273570/), [273580](https://steamdb.info/app/273580/) | GPLv3 | ??? |
+[EternalJK](https://github.com/eternalcodes/EternalJK) | [6020](https://steamdb.info/app/6020/) | GPLv2 | ??? | Focuses on multiplayer only
 [Falltergeist](https://github.com/falltergeist/falltergeist) | [38410](https://steamdb.info/app/38410) | GPLv3 | ??? | Fallout 1 is planned after release. Fallout 2 doesn't work completely yet. 
 [ioquake3](https://github.com/ioquake/ioq3) | [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/) | GPLv2 | NO |
 [jk2mv](https://jk2mv.org/) | [6030](https://steamdb.info/app/6030/) | GPLv2 | ??? | Focuses on multiplayer only.
