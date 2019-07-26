@@ -24,6 +24,7 @@ Great list of potential candidates: https://osgameclones.com/
 [OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | [285330](https://steamdb.info/app/285330/) | [GPLv3](https://github.com/OpenRCT2/OpenRCT2/blob/develop/licence.txt) | ??? |
 [OpenXcom](https://github.com/OpenXcom/OpenXcom) | [7650](https://steamdb.info/app/7650/), [7760](https://steamdb.info/app/7760/) | GPLv3 | YES | Needs [yaml-cpp](https://github.com/jbeder/yaml-cpp) and `SDL_gfx`
 [RBDOOM-3-BFG](https://github.com/RobertBeckebans/RBDOOM-3-BFG) | [208200](https://store.steampowered.com/app/208200/) | GPLv3 | ??? |
+[DarkSpaces](http://www.icculus.org/twilight/darkplaces/index.html) | [2310](https://steamdb.info/app/2310/) | GPLv2 | ??? |
 [vkQuake](https://github.com/Novum/vkQuake) | [2310](https://steamdb.info/app/2310/) | GPLv2 | ??? |
 [Whispers of a Machine AGS engine](https://github.com/josthas/WoaMAGS) | [631570](https://steamdb.info/app/631570/) | Artistic License 2.0 + mixed | ??? | 
 [xoreos](https://github.com/xoreos/xoreos) | [2760](https://steamdb.info/app/2760/), [7110](https://steamdb.info/app/7110/), [17450](https://steamdb.info/app/17450/), [20900](https://steamdb.info/app/20900/), [32370](https://steamdb.info/app/32370/), [47810](https://steamdb.info/app/47810/), [47900](https://steamdb.info/app/47900/), [208580](https://steamdb.info/app/208580/) | GPLv3 | ??? | Games doesn't work completely yet. Neverwinter Nights 2 and Dragon Age II is no longer available to buy from Steam. Not sure about Nevewinter Nights: Enhanced Edition support.
