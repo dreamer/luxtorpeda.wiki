@@ -10,6 +10,7 @@ Great list of potential candidates: https://osgameclones.com/
 
 | Engine | App IDs | License | Runtime* | Comments...
 |---	|---	|---	|---	|---	|
+[Arx Libertatis](https://arx-libertatis.org/) | [1700](https://store.steampowered.com/app/1700/) | GPLv3 | ??? |
 [Cortex Command](https://github.com/DataRealms/CCOSS) | [209670](https://store.steampowered.com/app/209670) | AGPLv3 |  ??? |
 [dhewm3](https://github.com/dhewm/dhewm3) | [9050](https://store.steampowered.com/app/9050/) | GPLv3 | ??? |
 [dxx-rebirth](https://github.com/dxx-rebirth/dxx-rebirth/) | [273570](https://steamdb.info/app/273570/), [273580](https://steamdb.info/app/273580/) | GPLv3 | ??? |
