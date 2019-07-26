@@ -16,10 +16,11 @@ Great list of potential candidates: https://osgameclones.com/
 [dxx-rebirth](https://github.com/dxx-rebirth/dxx-rebirth/) | [273570](https://steamdb.info/app/273570/), [273580](https://steamdb.info/app/273580/) | GPLv3 | ??? |
 [Falltergeist](https://github.com/falltergeist/falltergeist) | [38410](https://steamdb.info/app/38410) | GPLv3 | ??? | Fallout 1 is planned after release. Fallout 2 doesn't work completely yet. 
 [ioquake3](https://github.com/ioquake/ioq3) | [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/) | GPLv2 | NO |
+[jk2mv](https://jk2mv.org/) | [6030](https://steamdb.info/app/6030/) | GPLv2 | ??? | Focuses on multiplayer only.
 [q3e](https://github.com/ec-/Quake3e) | [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/) | GPLv2 | ??? |
 [JA2 Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) | [12370](https://steamdb.info/app/12370/), [545210](https://steamdb.info/app/545210/) | [Public Domain/SFI-SCLA](https://github.com/ja2-stracciatella/ja2-stracciatella#license) | ??? | JA2: UB doesn't work.
 [openage](https://github.com/SFTtech/openage) | [221380](https://store.steampowered.com/app/221380) [356500](https://store.steampowered.com/app/356500) | GPLv3 | ?? | 
-[OpenJK](https://github.com/JACoders/OpenJK) | [6020](https://steamdb.info/app/6020/), [6030](https://steamdb.info/app/6030/) | GPLv3 | NO |
+[OpenJK](https://github.com/JACoders/OpenJK) | [6020](https://steamdb.info/app/6020/), [6030](https://steamdb.info/app/6030/) | GPLv3 | NO | Project seems to be inactive with communities split to: jk2mv and EternalJK.
 [OpenMW](https://github.com/OpenMW/openmw) | [22320](https://steamdb.info/app/22320/) | [GPLv3](https://github.com/OpenMW/openmw/blob/master/LICENSE) | ??? |
 [OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | [285330](https://steamdb.info/app/285330/) | [GPLv3](https://github.com/OpenRCT2/OpenRCT2/blob/develop/licence.txt) | ??? |
 [OpenXcom](https://github.com/OpenXcom/OpenXcom) | [7650](https://steamdb.info/app/7650/), [7760](https://steamdb.info/app/7760/) | GPLv3 | YES | Needs [yaml-cpp](https://github.com/jbeder/yaml-cpp) and `SDL_gfx`
