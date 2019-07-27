@@ -26,6 +26,7 @@ Great list of potential candidates: https://osgameclones.com/
 [OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | [285330](https://steamdb.info/app/285330/) | [GPLv3](https://github.com/OpenRCT2/OpenRCT2/blob/develop/licence.txt) | ??? |
 [OpenXcom](https://github.com/OpenXcom/OpenXcom) | [7650](https://steamdb.info/app/7650/), [7760](https://steamdb.info/app/7760/) | GPLv3 | YES | Needs [yaml-cpp](https://github.com/jbeder/yaml-cpp) and `SDL_gfx`
 [RBDOOM-3-BFG](https://github.com/RobertBeckebans/RBDOOM-3-BFG) | [208200](https://store.steampowered.com/app/208200/) | GPLv3 | ??? |
+[REGoth](https://github.com/REGoth-project/REGoth-bs) | [65540](https://store.steampowered.com/app/65540/) [39510](https://store.steampowered.com/app/39510/) | MIT | ??? |
 [DarkSpaces](http://www.icculus.org/twilight/darkplaces/index.html) | [2310](https://steamdb.info/app/2310/) | GPLv2 | ??? |
 [vkQuake](https://github.com/Novum/vkQuake) | [2310](https://steamdb.info/app/2310/) | GPLv2 | ??? |
 [Whispers of a Machine AGS engine](https://github.com/josthas/WoaMAGS) | [631570](https://steamdb.info/app/631570/) | Artistic License 2.0 + mixed | ??? | 
