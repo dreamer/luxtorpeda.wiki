@@ -93,14 +93,35 @@ TODO: List requirements
 
 <tr>
 <td>✅</td>
-<td>✅</td>
+<td>❌</td> 
 <td><a href="https://github.com/iortcw/iortcw">iorctw</a></td>
 <td><a href="https://steamdb.info/app/9010/">9010</a></td>
 <td>GPLv3</td>
 <td></td>
+</tr>
+
+<tr>
+<td></td>
+<td>?</td>
+<td><a href="https://zdoom.org/">GZDoom</a></td>
+<td><a href="https://steamdb.info/app/2280">2280</a></td>
+<td>GPLv3</td>
+<td>TODO translate <a href="https://zdoom.org/wiki/Category:Supported_games">full list of supported games</a> to steam app ids.</td>
+</tr>
+
+<!--
+<tr>
+<td></td> ← packaged?
+<td></td> ← steam runtime is enough? use ✅, ❌ or ?
+<td><a href="">engine name</a></td>
+<td><a href="https://steamdb.info/app/0000">0000</a></td>
+<td>license</td>
+<td>comments</td>
+</tr>
+-->
+
 </tbody>
 </table>
-
 
 ### List of candidates
 
