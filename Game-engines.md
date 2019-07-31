@@ -93,7 +93,7 @@ TODO: List requirements
 
 <tr>
 <td>✅</td>
-<td>❌</td> 
+<td>✅</td> 
 <td><a href="https://github.com/iortcw/iortcw">iorctw</a></td>
 <td><a href="https://steamdb.info/app/9010/">9010</a></td>
 <td>GPLv3</td>
@@ -107,6 +107,15 @@ TODO: List requirements
 <td><a href="https://steamdb.info/app/2280">2280</a></td>
 <td>GPLv3</td>
 <td>TODO translate <a href="https://zdoom.org/wiki/Category:Supported_games">full list of supported games</a> to steam app ids.</td>
+</tr>
+
+<tr>
+<td></td>
+<td>❌</td>
+<td><a href="https://github.com/scp-fs2open/fs2open.github.com">FS2Open</a></td>
+<td><a href="https://steamdb.info/app/273620">273620</a></td>
+<td>Volition</td>
+<td>Non-libre, non-commercial license. Probably ok to be distributed, but needs to be investigated; <a href="https://github.com/dreamer/luxtorpeda/issues/7">#7</a></td>
 </tr>
 
 <!--
