@@ -4,7 +4,30 @@ TODO: List requirements
 
 *basically, needs to: work on Linux, be free/libre, open-source, at least semi-actively maintained, support a Steam game, use Git repo, and work in 64-bit only environment; there might be exceptions*
 
-## List of candidates
+### On agenda (WIP and supported engines)
+
+\* - Requires additional dependencies beyond what is provided by the Steam Runtime
+
+<table>
+<tr>
+<th>Engine</th><th>App IDs</th><th>License</th><th>Runtime*</th><th>Comments…</th>
+</tr>
+
+<tr>
+<td><a href="https://github.com/dhewm/dhewm3">dhewm3</a></td>
+<td>
+<a href="https://steamdb.info/app/9050/">9050</a>,
+<a href="https://steamdb.info/app/9070/">9070</a>,
+<a href="https://steamdb.info/app/9100/">9100</a>
+</td>
+<td>GPLv3</td>
+<td>NO</td>
+<td>9100 TBD</td>
+</tr>
+
+</table>
+
+### List of candidates
 
 Great list of potential candidates: https://osgameclones.com/
 
@@ -12,7 +35,6 @@ Great list of potential candidates: https://osgameclones.com/
 |---	|---	|---	|---	|---	|
 [Arx Libertatis](https://arx-libertatis.org/) | [1700](https://store.steampowered.com/app/1700/) | GPLv3 | ??? |
 [Cortex Command](https://github.com/DataRealms/CCOSS) | [209670](https://store.steampowered.com/app/209670) | AGPLv3 |  ??? |
-[dhewm3](https://github.com/dhewm/dhewm3) | [9050](https://store.steampowered.com/app/9050/) [9070](https://steamdb.info/app/9070/) [9100](https://steamdb.info/app/9100/) | GPLv3 | ??? |
 [dxx-rebirth](https://github.com/dxx-rebirth/dxx-rebirth/) | [273570](https://steamdb.info/app/273570/), [273580](https://steamdb.info/app/273580/) | GPLv3 | ??? |
 [EternalJK](https://github.com/eternalcodes/EternalJK) | [6020](https://steamdb.info/app/6020/) | GPLv2 | ??? | Focuses on multiplayer only
 [Falltergeist](https://github.com/falltergeist/falltergeist) | [38410](https://steamdb.info/app/38410) | GPLv3 | ??? | Fallout 1 is planned after release. Fallout 2 doesn't work completely yet. 
