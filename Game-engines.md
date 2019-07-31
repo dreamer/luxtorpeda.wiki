@@ -11,7 +11,7 @@ TODO: List requirements
 
 <table>
 <thead>
-<tr><th>P</th><th>R</th><th>Engine</th><th>App IDs</th><th>License</th><th>Comments…</th></tr>
+<tr><th>P</th><th>R</th><th>Engine</th><th>App IDs</th><th>License</th><th>Comments</th></tr>
 </thead>
 <tbody>
 
@@ -70,7 +70,7 @@ TODO: List requirements
 <td><a href="https://github.com/OpenMW/openmw">OpenMW</a></td>
 <td><a href="https://steamdb.info/app/22320/">22320</a></td>
 <td><a href="https://github.com/OpenMW/openmw/blob/master/LICENSE">GPLv3</a></td>
-<td>#6</td>
+<td><a href="https://github.com/dreamer/luxtorpeda/issues/6">#6</a></td>
 </tr>
 
 <tr>
@@ -82,26 +82,42 @@ TODO: List requirements
 <td>Needs <a href="https://github.com/jbeder/yaml-cpp">yaml-cpp</a> and <code>SDL_gfx</code> (1.2).</td>
 </tr>
 
+<tr>
+<td></td>
+<td>❌</td>
+<td><a href="https://arx-libertatis.org/">Arx Libertatis</a></td>
+<td><a href="https://steamdb.info/app/1700/">1700</a></td>
+<td>GPLv3</td>
+<td><a href="https://github.com/dreamer/luxtorpeda/issues/3">#3</a></td>
+</tr>
+
+<tr>
+<td>✅</td>
+<td>✅</td>
+<td><a href="https://github.com/iortcw/iortcw">iorctw</a></td>
+<td><a href="https://steamdb.info/app/9010/">9010</a></td>
+<td>GPLv3</td>
+<td></td>
 </tbody>
 </table>
+
 
 ### List of candidates
 
 Great list of potential candidates: https://osgameclones.com/
 
-| Engine | App IDs | License | Runtime* | Comments...
-|---	|---	|---	|---	|---	|
-[Arx Libertatis](https://arx-libertatis.org/) | [1700](https://store.steampowered.com/app/1700/) | GPLv3 | ??? |
-[Cortex Command](https://github.com/DataRealms/CCOSS) | [209670](https://store.steampowered.com/app/209670) | AGPLv3 |  ??? |
-[dxx-rebirth](https://github.com/dxx-rebirth/dxx-rebirth/) | [273570](https://steamdb.info/app/273570/), [273580](https://steamdb.info/app/273580/) | GPLv3 | ??? |
-[Falltergeist](https://github.com/falltergeist/falltergeist) | [38410](https://steamdb.info/app/38410) | GPLv3 | ??? | Fallout 1 is planned after release. Fallout 2 doesn't work completely yet. 
-[q3e](https://github.com/ec-/Quake3e) | [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/) | GPLv2 | ??? |
-[JA2 Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) | [12370](https://steamdb.info/app/12370/), [545210](https://steamdb.info/app/545210/) | [Public Domain/SFI-SCLA](https://github.com/ja2-stracciatella/ja2-stracciatella#license) | ??? | JA2: UB doesn't work.
-[openage](https://github.com/SFTtech/openage) | [221380](https://store.steampowered.com/app/221380) [356500](https://store.steampowered.com/app/356500) | GPLv3 | ?? | 
-[OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | [285330](https://steamdb.info/app/285330/) | [GPLv3](https://github.com/OpenRCT2/OpenRCT2/blob/develop/licence.txt) | ??? |
-[RBDOOM-3-BFG](https://github.com/RobertBeckebans/RBDOOM-3-BFG) | [208200](https://store.steampowered.com/app/208200/) | GPLv3 | ??? |
-[REGoth](https://github.com/REGoth-project/REGoth-bs) | [65540](https://store.steampowered.com/app/65540/) [39510](https://store.steampowered.com/app/39510/) | MIT | ??? |
-[DarkPlaces](http://www.icculus.org/twilight/darkplaces/index.html) | [2310](https://steamdb.info/app/2310/) | GPLv2 | ??? |
-[vkQuake](https://github.com/Novum/vkQuake) | [2310](https://steamdb.info/app/2310/) | GPLv2 | ??? |
-[Whispers of a Machine AGS engine](https://github.com/josthas/WoaMAGS) | [631570](https://steamdb.info/app/631570/) | Artistic License 2.0 + mixed | ??? | 
-[xoreos](https://github.com/xoreos/xoreos) | [2760](https://steamdb.info/app/2760/), [7110](https://steamdb.info/app/7110/), [17450](https://steamdb.info/app/17450/), [20900](https://steamdb.info/app/20900/), [32370](https://steamdb.info/app/32370/), [47810](https://steamdb.info/app/47810/), [47900](https://steamdb.info/app/47900/), [208580](https://steamdb.info/app/208580/) | GPLv3 | ??? | Games doesn't work completely yet. Neverwinter Nights 2 and Dragon Age II is no longer available to buy from Steam. Not sure about Nevewinter Nights: Enhanced Edition support.
+| Engine | App IDs | License | Comments
+|---     |---      |---      |---          |
+[Cortex Command](https://github.com/DataRealms/CCOSS) | [209670](https://store.steampowered.com/app/209670) | AGPLv3 |
+[dxx-rebirth](https://github.com/dxx-rebirth/dxx-rebirth/) | [273570](https://steamdb.info/app/273570/), [273580](https://steamdb.info/app/273580/) | GPLv3 |
+[Falltergeist](https://github.com/falltergeist/falltergeist) | [38410](https://steamdb.info/app/38410) | GPLv3 | Fallout 1 is planned after release. Fallout 2 doesn't work completely yet. 
+[q3e](https://github.com/ec-/Quake3e) | [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/) | GPLv2 |
+[JA2 Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) | [12370](https://steamdb.info/app/12370/), [545210](https://steamdb.info/app/545210/) | [Public Domain/SFI-SCLA](https://github.com/ja2-stracciatella/ja2-stracciatella#license) | JA2: UB doesn't work.
+[openage](https://github.com/SFTtech/openage) | [221380](https://store.steampowered.com/app/221380) [356500](https://store.steampowered.com/app/356500) | GPLv3 | 
+[OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | [285330](https://steamdb.info/app/285330/) | [GPLv3](https://github.com/OpenRCT2/OpenRCT2/blob/develop/licence.txt) |
+[RBDOOM-3-BFG](https://github.com/RobertBeckebans/RBDOOM-3-BFG) | [208200](https://store.steampowered.com/app/208200/) | GPLv3 |
+[REGoth](https://github.com/REGoth-project/REGoth-bs) | [65540](https://store.steampowered.com/app/65540/) [39510](https://store.steampowered.com/app/39510/) | MIT |
+[DarkPlaces](http://www.icculus.org/twilight/darkplaces/index.html) | [2310](https://steamdb.info/app/2310/) | GPLv2 |
+[vkQuake](https://github.com/Novum/vkQuake) | [2310](https://steamdb.info/app/2310/) | GPLv2 |
+[Whispers of a Machine AGS engine](https://github.com/josthas/WoaMAGS) | [631570](https://steamdb.info/app/631570/) | Artistic License 2.0 + mixed |
+[xoreos](https://github.com/xoreos/xoreos) | [2760](https://steamdb.info/app/2760/), [7110](https://steamdb.info/app/7110/), [17450](https://steamdb.info/app/17450/), [20900](https://steamdb.info/app/20900/), [32370](https://steamdb.info/app/32370/), [47810](https://steamdb.info/app/47810/), [47900](https://steamdb.info/app/47900/), [208580](https://steamdb.info/app/208580/) | GPLv3 | Games doesn't work completely yet. Neverwinter Nights 2 and Dragon Age II is no longer available to buy from Steam. Not sure about Nevewinter Nights: Enhanced Edition support.
