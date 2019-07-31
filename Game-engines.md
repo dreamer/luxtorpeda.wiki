@@ -6,15 +6,18 @@ TODO: List requirements
 
 ### On agenda (WIP and supported engines)
 
-\* - Requires additional dependencies beyond what is provided by the Steam Runtime
+**P** - Engine packaged already    
+**R** - Requires only Steam Runtime (no additional dependencies)
 
 <table>
 <thead>
-<tr><th>Engine</th><th>App IDs</th><th>License</th><th>Runtime*</th><th>Comments…</th></tr>
+<tr><th>P</th><th>R</th><th>Engine</th><th>App IDs</th><th>License</th><th>Comments…</th></tr>
 </thead>
 <tbody>
 
 <tr>
+<td>✅</td>
+<td>✅</td>
 <td><a href="https://github.com/dhewm/dhewm3">dhewm3</a></td>
 <td>
 <a href="https://steamdb.info/app/9050/">9050</a>,
@@ -22,55 +25,60 @@ TODO: List requirements
 <a href="https://steamdb.info/app/9100/">9100</a>
 </td>
 <td>GPLv3</td>
-<td>NO</td>
 <td>9100 TBD</td>
 </tr>
 
 <tr>
+<td>✅</td>
+<td>✅</td>
 <td><a href="https://github.com/ioquake/ioq3">ioquake3</a></td>
 <td><a href="https://steamdb.info/app/2200/">2200</a>, <a href="https://steamdb.info/app/2350/">2350</a>, <a href="https://steamdb.info/app/9080/">9080</a>, <a href="https://steamdb.info/app/9090/">9090</a></td>
 <td>GPLv2</td>
-<td>NO</td>
 <td>Only 2200 supported so far; <a href="https://discourse.ioquake.org/t/what-does-pak0-contain/1097/5">demo version has some caveats</a></td>
 </tr>
 
 <tr>
+<td>✅</td>
+<td>✅</td>
 <td><a href="https://github.com/JACoders/OpenJK">OpenJK</a></td>
 <td><a href="https://steamdb.info/app/6020/">6020</a>, <a href="https://steamdb.info/app/6030/">6030</a></td>
 <td>GPLv2</td>
-<td>NO</td>
 <td>Project seems to be inactive with communities split to: jk2mv and EternalJK.</td>
 </tr>
 
 <tr>
+<td></td>
+<td>?</td>
 <td><a href="https://github.com/eternalcodes/EternalJK">EternalJK</a></td>
 <td><a href="https://steamdb.info/app/6020/">6020</a></td>
 <td>GPLv2</td>
-<td>???</td>
 <td>To be used for MP only</td>
 </tr>
 
 <tr>
+<td></td>
+<td>?</td>
 <td><a href="https://jk2mv.org/">jk2mv</a></td>
 <td><a href="https://steamdb.info/app/6030/">6030</a></td>
 <td>GPLv2</td>
-<td>???</td>
 <td>To be used for MP only</td>
 </tr>
 
 <tr>
+<td></td>
+<td>❌</td>
 <td><a href="https://github.com/OpenMW/openmw">OpenMW</a></td>
 <td><a href="https://steamdb.info/app/22320/">22320</a></td>
 <td><a href="https://github.com/OpenMW/openmw/blob/master/LICENSE">GPLv3</a></td>
-<td>YES</td>
 <td>#6</td>
 </tr>
 
 <tr>
+<td>✅</td>
+<td>❌</td>
 <td><a href="https://github.com/OpenXcom/OpenXcom">OpenXcom</a></td>
 <td><a href="https://steamdb.info/app/7650/">7650</a>, <a href="https://steamdb.info/app/7760/">7760</a></td>
 <td>GPLv3</td>
-<td>YES</td>
 <td>Needs <a href="https://github.com/jbeder/yaml-cpp">yaml-cpp</a> and <code>SDL_gfx</code> (1.2).</td>
 </tr>
 
