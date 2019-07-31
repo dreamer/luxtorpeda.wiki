@@ -134,7 +134,8 @@ TODO: List requirements
 
 ### List of candidates
 
-Great list of potential candidates: https://osgameclones.com/
+Great list of potential candidates: https://osgameclones.com/    
+List of old closed source ports: https://www.liflg.org/?catid=6
 
 | Engine | App IDs | License | Comments
 |---     |---      |---      |---          |
