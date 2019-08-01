@@ -104,9 +104,17 @@ TODO: List requirements
 <td></td>
 <td>?</td>
 <td><a href="https://zdoom.org/">GZDoom</a></td>
-<td><a href="https://steamdb.info/app/2280">2280</a></td>
+<td>
+<a href="https://steamdb.info/app/2280">2280</a>,
+<a href="https://steamdb.info/app/2290">2290</a>,
+<a href="https://steamdb.info/app/2300">2300</a>,
+<a href="https://steamdb.info/app/2360">2360</a>,
+<a href="https://steamdb.info/app/2370">2370</a>,
+<a href="https://steamdb.info/app/2390">2390</a>,
+<a href="https://steamdb.info/app/9160">9160</a>
+</td>
 <td>GPLv3</td>
-<td>TODO translate <a href="https://zdoom.org/wiki/Category:Supported_games">full list of supported games</a> to steam app ids.</td>
+<td><a href="https://zdoom.org/wiki/Category:Supported_games">Full list of supported games</a></td>
 </tr>
 
 <tr>
