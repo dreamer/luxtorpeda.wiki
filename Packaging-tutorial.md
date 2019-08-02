@@ -24,7 +24,7 @@ All the usual steps involved with settiing up Git are required: uploading you ss
 3. Run bootstrap script inside the newly cloned repo:
 
        $ cd opengame-x
-       $ ./bootstrap/start.sh
+       $ ./bootstrap/start.py
 
     The script will ask you to confirm the package name and ask for Steam AppIds this game will be used for. AppIds should be a list of space-separated numbers, e.g. `12340 56780`.
 
