@@ -163,3 +163,5 @@ List of old closed source ports: https://www.liflg.org/?catid=6
 [ECWolf](https://maniacsvault.net/ecwolf/) | [2270](https://steamdb.info/app/2270/), [9000](https://steamdb.info/app/9000/), [371180](https://steamdb.info/app/371180/) | [GPL](https://maniacsvault.net/ecwolf/wiki/Source_code) | Uses mercurial.
 [Wolf4SDL](https://github.com/mozzwald/wolf4sdl) | [2270](https://steamdb.info/app/2270/), [9000](https://steamdb.info/app/9000/) | ? | Not sure if this is maintained repo; original code was released on several licenses, GPL included but the license in this repo is not GPL. TODO Debian packages GPL-compatible version - check that.
 [Shockolate](https://github.com/Interrupt/systemshock) | [410700](https://steamdb.info/app/410700/) | GPLv3 |
+SWF| ------ | ----- | Some steam games are made with Flash, and are bundled with a flash player
+Java| ------ | ----- | Some steam games are made with Java, and are bundled with java
