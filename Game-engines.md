@@ -101,8 +101,8 @@ TODO: List requirements
 </tr>
 
 <tr>
-<td></td>
-<td>?</td>
+<td>✅</td>
+<td>✅</td>
 <td><a href="https://zdoom.org/">GZDoom</a></td>
 <td>
 <a href="https://steamdb.info/app/2280">2280</a>,
@@ -111,10 +111,14 @@ TODO: List requirements
 <a href="https://steamdb.info/app/2360">2360</a>,
 <a href="https://steamdb.info/app/2370">2370</a>,
 <a href="https://steamdb.info/app/2390">2390</a>,
-<a href="https://steamdb.info/app/9160">9160</a>
+<a href="https://steamdb.info/app/9160">9160</a>,
+<a href="https://steamdb.info/app/317040">317040</a>
 </td>
 <td>GPLv3</td>
-<td><a href="https://zdoom.org/wiki/Category:Supported_games">Full list of supported games</a></td>
+<td>
+<a href="https://zdoom.org/wiki/Category:Supported_games">Full list of supported games</a>;
+2370 broken (broken wad AND gzdoom bug); 9160 does not work out of the box; 317040 TBD. Packaged old version 3.7.2 - newer ones require compiler with C++17 support (not available in Steam Runtime). This version has security issues.
+</td>
 </tr>
 
 <tr>
