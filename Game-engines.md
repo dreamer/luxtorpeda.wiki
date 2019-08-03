@@ -117,7 +117,7 @@ TODO: List requirements
 <td>GPLv3</td>
 <td>
 <a href="https://zdoom.org/wiki/Category:Supported_games">Full list of supported games</a>;
-2370 broken (broken wad AND gzdoom bug); 9160 does not work out of the box; 317040 TBD. Packaged old version 3.7.2 - newer ones require compiler with C++17 support (not available in Steam Runtime). This version has security issues.
+2370 broken (broken wad AND gzdoom bug); 9160 does not work out of the box; 317040 TBD.
 </td>
 </tr>
 
