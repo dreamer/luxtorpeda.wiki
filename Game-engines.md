@@ -353,3 +353,5 @@ List of old closed source ports: https://www.liflg.org/?catid=6
 List other suggestions here.
 
 * Some steam games are made with Flash, and are bundled with a flash player. Adobe still has [Adobe Flash Player Projector (64-bit)](https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flash_player_sa_linux.x86_64.tar.gz) available, so it might be used. TODO: list the steam AppIds of games that could be run this way.
+
+* Some more candidates can be found by scouring through this list: https://steam.fandom.com/wiki/List_of_DRM-free_games
