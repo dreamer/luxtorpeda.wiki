@@ -169,3 +169,4 @@ List of old closed source ports: https://www.liflg.org/?catid=6
 [Shockolate](https://github.com/Interrupt/systemshock) | [410700](https://steamdb.info/app/410700/) | GPLv3 |
 SWF| ------ | ----- | Some steam games are made with Flash, and are bundled with a flash player
 Java| ------ | ----- | Some steam games are made with Java, and are bundled with java
+[Hexen II: Hammer of Thyrion ](http://uhexen2.sourceforge.net/) | [9060](https://steamdb.info/app/9060/) | [GPL](https://sourceforge.net/p/uhexen2/code/HEAD/tree/trunk/docs/COPYING) | Uses SVN :(
