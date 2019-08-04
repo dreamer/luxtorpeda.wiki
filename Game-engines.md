@@ -43,9 +43,9 @@ Rough priorities:
 <td>✅</td>
 <td><a href="https://github.com/dhewm/dhewm3">dhewm3</a></td>
 <td>
-<a href="https://steamdb.info/app/9050/">9050</a>,
-<a href="https://steamdb.info/app/9070/">9070</a>,
-<a href="https://steamdb.info/app/9100/">9100</a>
+  <a href="https://steamdb.info/app/9050/">9050</a>
+  <a href="https://steamdb.info/app/9070/">9070</a>
+  <a href="https://steamdb.info/app/9100/">9100</a>
 </td>
 <td>GPLv3</td>
 <td>9100 TBD</td>
@@ -55,7 +55,12 @@ Rough priorities:
 <td>✅</td>
 <td>✅</td>
 <td><a href="https://github.com/ioquake/ioq3">ioquake3</a></td>
-<td><a href="https://steamdb.info/app/2200/">2200</a>, <a href="https://steamdb.info/app/2350/">2350</a>, <a href="https://steamdb.info/app/9080/">9080</a>, <a href="https://steamdb.info/app/9090/">9090</a></td>
+<td>
+  <a href="https://steamdb.info/app/2200/">2200</a>
+  <a href="https://steamdb.info/app/2350/">2350</a>
+  <a href="https://steamdb.info/app/9080/">9080</a>
+  <a href="https://steamdb.info/app/9090/">9090</a>
+</td>
 <td>GPLv2</td>
 <td>Only 2200 supported so far; <a href="https://discourse.ioquake.org/t/what-does-pak0-contain/1097/5">demo version has some caveats</a></td>
 </tr>
@@ -64,7 +69,10 @@ Rough priorities:
 <td>✅</td>
 <td>✅</td>
 <td><a href="https://github.com/JACoders/OpenJK">OpenJK</a></td>
-<td><a href="https://steamdb.info/app/6020/">6020</a>, <a href="https://steamdb.info/app/6030/">6030</a></td>
+<td>
+  <a href="https://steamdb.info/app/6020/">6020</a>
+  <a href="https://steamdb.info/app/6030/">6030</a>
+</td>
 <td>GPLv2</td>
 <td>Project seems to be inactive with communities split to: jk2mv and EternalJK.</td>
 </tr>
@@ -73,7 +81,9 @@ Rough priorities:
 <td></td>
 <td>?</td>
 <td><a href="https://github.com/eternalcodes/EternalJK">EternalJK</a></td>
-<td><a href="https://steamdb.info/app/6020/">6020</a></td>
+<td>
+  <a href="https://steamdb.info/app/6020/">6020</a>
+</td>
 <td>GPLv2</td>
 <td>To be used for MP only</td>
 </tr>
@@ -82,7 +92,9 @@ Rough priorities:
 <td></td>
 <td>?</td>
 <td><a href="https://jk2mv.org/">jk2mv</a></td>
-<td><a href="https://steamdb.info/app/6030/">6030</a></td>
+<td>
+  <a href="https://steamdb.info/app/6030/">6030</a>
+</td>
 <td>GPLv2</td>
 <td>To be used for MP only</td>
 </tr>
@@ -91,7 +103,9 @@ Rough priorities:
 <td></td>
 <td>❌</td>
 <td><a href="https://github.com/OpenMW/openmw">OpenMW</a></td>
-<td><a href="https://steamdb.info/app/22320/">22320</a></td>
+<td>
+  <a href="https://steamdb.info/app/22320/">22320</a>
+</td>
 <td><a href="https://github.com/OpenMW/openmw/blob/master/LICENSE">GPLv3</a></td>
 <td><a href="https://github.com/dreamer/luxtorpeda/issues/6">#6</a></td>
 </tr>
@@ -100,7 +114,10 @@ Rough priorities:
 <td>✅</td>
 <td>❌</td>
 <td><a href="https://github.com/OpenXcom/OpenXcom">OpenXcom</a></td>
-<td><a href="https://steamdb.info/app/7650/">7650</a>, <a href="https://steamdb.info/app/7760/">7760</a></td>
+<td>
+  <a href="https://steamdb.info/app/7650/">7650</a>
+  <a href="https://steamdb.info/app/7760/">7760</a>
+</td>
 <td>GPLv3</td>
 <td>Needs <a href="https://github.com/jbeder/yaml-cpp">yaml-cpp</a> and <code>SDL_gfx</code> (1.2).</td>
 </tr>
@@ -109,7 +126,9 @@ Rough priorities:
 <td></td>
 <td>❌</td>
 <td><a href="https://arx-libertatis.org/">Arx Libertatis</a></td>
-<td><a href="https://steamdb.info/app/1700/">1700</a></td>
+<td>
+  <a href="https://steamdb.info/app/1700/">1700</a>
+</td>
 <td>GPLv3</td>
 <td><a href="https://github.com/dreamer/luxtorpeda/issues/3">#3</a></td>
 </tr>
@@ -118,7 +137,9 @@ Rough priorities:
 <td>✅</td>
 <td>✅</td> 
 <td><a href="https://github.com/iortcw/iortcw">iorctw</a></td>
-<td><a href="https://steamdb.info/app/9010/">9010</a></td>
+<td>
+  <a href="https://steamdb.info/app/9010/">9010</a>
+</td>
 <td>GPLv3</td>
 <td></td>
 </tr>
@@ -128,14 +149,14 @@ Rough priorities:
 <td>✅</td>
 <td><a href="https://zdoom.org/">GZDoom</a></td>
 <td>
-<a href="https://steamdb.info/app/2280">2280</a>,
-<a href="https://steamdb.info/app/2290">2290</a>,
-<a href="https://steamdb.info/app/2300">2300</a>,
-<a href="https://steamdb.info/app/2360">2360</a>,
-<a href="https://steamdb.info/app/2370">2370</a>,
-<a href="https://steamdb.info/app/2390">2390</a>,
-<a href="https://steamdb.info/app/9160">9160</a>,
-<a href="https://steamdb.info/app/317040">317040</a>
+  <a href="https://steamdb.info/app/2280">2280</a>
+  <a href="https://steamdb.info/app/2290">2290</a>
+  <a href="https://steamdb.info/app/2300">2300</a>
+  <a href="https://steamdb.info/app/2360">2360</a>
+  <a href="https://steamdb.info/app/2370">2370</a>
+  <a href="https://steamdb.info/app/2390">2390</a>
+  <a href="https://steamdb.info/app/9160">9160</a>
+  <a href="https://steamdb.info/app/317040">317040</a>
 </td>
 <td>GPLv3</td>
 <td>
@@ -148,7 +169,9 @@ Rough priorities:
 <td></td>
 <td>❌</td>
 <td><a href="https://github.com/scp-fs2open/fs2open.github.com">FS2Open</a></td>
-<td><a href="https://steamdb.info/app/273620">273620</a></td>
+<td>
+  <a href="https://steamdb.info/app/273620">273620</a>
+</td>
 <td>Volition</td>
 <td>Non-libre, non-commercial license. Probably ok to be distributed, but needs to be investigated; <a href="https://github.com/dreamer/luxtorpeda/issues/7">#7</a></td>
 </tr>
@@ -173,6 +196,8 @@ Rough priorities:
 
 Great list of potential candidates: https://osgameclones.com/    
 
+*Append new entries at the end of the table*
+
 <table>
 <thead>
 <tr><th>Engine</th><th>App IDs</th><th>License</th><th>Comments</th></tr>
@@ -183,7 +208,7 @@ Great list of potential candidates: https://osgameclones.com/
 <td><a href="https://github.com/bibendovsky/bstone">BStone</a></td>
 <td>
   <a href="https://steamdb.info/app/358190/">358190</a>
-, <a href="https://steamdb.info/app/358310/">358310</a>
+  <a href="https://steamdb.info/app/358310/">358310</a>
 </td>
 <td>GPLv2</td>
 <td>Requires C++14 compiler, CMake 3.1.3, and  SDL v2.0.4</td>
@@ -193,11 +218,11 @@ Great list of potential candidates: https://osgameclones.com/
 <td><a href="http://clonekeenplus.sourceforge.net/download.php">Commander Genius</a></td>
 <td>
   <a href="https://steamdb.info/app/9180/">9180</a>
-, <a href="https://steamdb.info/app/2220/">2220</a>
-, <a href="https://steamdb.info/app/2230/">2230</a>
-, <a href="https://steamdb.info/app/2240/">2240</a>
-, <a href="https://steamdb.info/app/2250/">2250</a>
-, <a href="https://steamdb.info/app/2260/">2260</a>
+  <a href="https://steamdb.info/app/2220/">2220</a>
+  <a href="https://steamdb.info/app/2230/">2230</a>
+  <a href="https://steamdb.info/app/2240/">2240</a>
+  <a href="https://steamdb.info/app/2250/">2250</a>
+  <a href="https://steamdb.info/app/2260/">2260</a>
 </td>
 <td>GPLv2</td>
 <td></td>
@@ -205,126 +230,181 @@ Great list of potential candidates: https://osgameclones.com/
 
 <tr>
 <td><a href="https://github.com/DataRealms/CCOSS">Cortex Command</a></td>
-<td><a href="https://store.steampowered.com/app/209670">209670</a></td>
+<td>
+  <a href="https://store.steampowered.com/app/209670">209670</a>
+</td>
 <td>AGPLv3</td>
 <td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/dxx-rebirth/dxx-rebirth/">dxx-rebirth</a></td>
-<td><a href="https://steamdb.info/app/273570/">273570</a>, <a href="https://steamdb.info/app/273580/">273580</a></td>
+<td>
+  <a href="https://steamdb.info/app/273570/">273570</a>
+  <a href="https://steamdb.info/app/273580/">273580</a>
+</td>
 <td>GPLv3</td>
 <td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/falltergeist/falltergeist">Falltergeist</a></td>
-<td><a href="https://steamdb.info/app/38410">38410</a></td>
+<td>
+  <a href="https://steamdb.info/app/38410">38410</a>
+</td>
 <td>GPLv3</td>
 <td>Fallout 1 is planned after release. Fallout 2 doesn't work completely yet.</td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/ec-/Quake3e">q3e</a></td>
-<td><a href="https://steamdb.info/app/2200/">2200</a>, <a href="https://steamdb.info/app/2350/">2350</a></td>
+<td>
+  <a href="https://steamdb.info/app/2200/">2200</a>
+  <a href="https://steamdb.info/app/2350/">2350</a>
+</td>
 <td>GPLv2</td>
 <td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/ja2-stracciatella/ja2-stracciatella">JA2 Stracciatella</a></td>
-<td><a href="https://steamdb.info/app/12370/">12370</a>, <a href="https://steamdb.info/app/545210/">545210</a></td>
+<td>
+  <a href="https://steamdb.info/app/12370/">12370</a>
+  <a href="https://steamdb.info/app/545210/">545210</a>
+</td>
 <td><a href="https://github.com/ja2-stracciatella/ja2-stracciatella#license">Public Domain/SFI-SCLA</a></td>
 <td>JA2: UB doesn't work.</td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/SFTtech/openage">openage</a></td>
-<td><a href="https://store.steampowered.com/app/221380">221380</a> <a href="https://store.steampowered.com/app/356500">356500</a></td>
+<td>
+  <a href="https://store.steampowered.com/app/221380">221380</a>
+  <a href="https://store.steampowered.com/app/356500">356500</a>
+</td>
 <td>GPLv3</td>
 <td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/OpenRCT2/OpenRCT2">OpenRCT2</a></td>
-<td><a href="https://steamdb.info/app/285330/">285330</a></td>
+<td>
+  <a href="https://steamdb.info/app/285330/">285330</a>
+</td>
 <td><a href="https://github.com/OpenRCT2/OpenRCT2/blob/develop/licence.txt">GPLv3</a></td>
 <td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/RobertBeckebans/RBDOOM-3-BFG">RBDOOM-3-BFG</a></td>
-<td><a href="https://store.steampowered.com/app/208200/">208200</a></td>
+<td>
+  <a href="https://store.steampowered.com/app/208200/">208200</a>
+</td>
 <td>GPLv3</td>
 <td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/REGoth-project/REGoth-bs">REGoth</a></td>
-<td><a href="https://store.steampowered.com/app/65540/">65540</a> <a href="https://store.steampowered.com/app/39510/">39510</a></td>
+<td>
+  <a href="https://store.steampowered.com/app/65540/">65540</a>
+  <a href="https://store.steampowered.com/app/39510/">39510</a>
+</td>
 <td>MIT</td>
 <td></td>
 </tr>
 
 <tr>
 <td><a href="http://www.icculus.org/twilight/darkplaces/index.html">DarkPlaces</a></td>
-<td><a href="https://steamdb.info/app/2310/">2310</a></td>
+<td>
+  <a href="https://steamdb.info/app/2310/">2310</a>
+</td>
 <td>GPLv2</td>
 <td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/Novum/vkQuake">vkQuake</a></td>
-<td><a href="https://steamdb.info/app/2310/">2310</a></td>
+<td>
+  <a href="https://steamdb.info/app/2310/">2310</a>
+</td>
 <td>GPLv2</td>
 <td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/josthas/WoaMAGS">Whispers of a Machine AGS engine</a></td>
-<td><a href="https://steamdb.info/app/631570/">631570</a></td>
+<td>
+  <a href="https://steamdb.info/app/631570/">631570</a>
+</td>
 <td>Artistic License 2.0 + mixed</td>
 <td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/xoreos/xoreos">xoreos</a></td>
-<td><a href="https://steamdb.info/app/2760/">2760</a>, <a href="https://steamdb.info/app/7110/">7110</a>, <a href="https://steamdb.info/app/17450/">17450</a>, <a href="https://steamdb.info/app/20900/">20900</a>, <a href="https://steamdb.info/app/32370/">32370</a>, <a href="https://steamdb.info/app/47810/">47810</a>, <a href="https://steamdb.info/app/47900/">47900</a>, <a href="https://steamdb.info/app/208580/">208580</a></td>
+<td>
+  <a href="https://steamdb.info/app/2760/">2760</a>
+  <a href="https://steamdb.info/app/7110/">7110</a>
+  <a href="https://steamdb.info/app/17450/">17450</a>
+  <a href="https://steamdb.info/app/20900/">20900</a>
+  <a href="https://steamdb.info/app/32370/">32370</a>
+  <a href="https://steamdb.info/app/47810/">47810</a>
+  <a href="https://steamdb.info/app/47900/">47900</a>
+  <a href="https://steamdb.info/app/208580/">208580</a>
+</td>
 <td>GPLv3</td>
-<td>Games doesn't work completely yet. Neverwinter Nights 2 and Dragon Age II is no longer available to buy from Steam. Not sure about Nevewinter Nights: Enhanced Edition support.</td>
+<td>
+Games doesn't work completely yet. Neverwinter Nights 2 and Dragon Age II is
+no longer available to buy from Steam. Not sure about Nevewinter Nights:
+Enhanced Edition support.
+</td>
 </tr>
 
 <tr>
 <td><a href="https://maniacsvault.net/ecwolf/">ECWolf</a></td>
-<td><a href="https://steamdb.info/app/2270/">2270</a>, <a href="https://steamdb.info/app/9000/">9000</a>, <a href="https://steamdb.info/app/371180/">371180</a></td>
+<td>
+  <a href="https://steamdb.info/app/2270/">2270</a>
+  <a href="https://steamdb.info/app/9000/">9000</a>
+  <a href="https://steamdb.info/app/371180/">371180</a>
+</td>
 <td><a href="https://maniacsvault.net/ecwolf/wiki/Source_code">GPL</a></td>
 <td>Uses mercurial.</td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/mozzwald/wolf4sdl">Wolf4SDL</a></td>
-<td><a href="https://steamdb.info/app/2270/">2270</a>, <a href="https://steamdb.info/app/9000/">9000</a></td>
+<td>
+  <a href="https://steamdb.info/app/2270/">2270</a>
+  <a href="https://steamdb.info/app/9000/">9000</a>
+</td>
 <td>?</td>
 <td>Not sure if this is maintained repo; original code was released on several licenses, GPL included but the license in this repo is not GPL. TODO Debian packages GPL-compatible version - check that.</td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/Interrupt/systemshock">Shockolate</a></td>
-<td><a href="https://steamdb.info/app/410700/">410700</a></td>
+<td>
+  <a href="https://steamdb.info/app/410700/">410700</a>
+</td>
 <td>GPLv3</td>
 <td></td>
 </tr>
 
 <tr>
 <td><a href="http://uhexen2.sourceforge.net/">Hexen II: Hammer of Thyrion </a></td>
-<td><a href="https://steamdb.info/app/9060/">9060</a></td>
+<td>
+  <a href="https://steamdb.info/app/9060/">9060</a>
+</td>
 <td><a href="https://sourceforge.net/p/uhexen2/code/HEAD/tree/trunk/docs/COPYING">GPL</a></td>
 <td>Uses SVN :(</td>
 </tr>
 
 <tr>
 <td><a href="http://icculus.org/avp/">AVP</a></td>
-<td><a href="https://steamdb.info/app/3730/">3730</a></td>
+<td>
+  <a href="https://steamdb.info/app/3730/">3730</a>
+</td>
 <td>Rebellion; non-commercial</td>
 <td>Git repo disappeared, but code dumps are still available</td>
 </tr>
