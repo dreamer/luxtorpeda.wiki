@@ -62,7 +62,14 @@ Rough priorities:
   <a href="https://steamdb.info/app/9090/">9090</a>
 </td>
 <td>GPLv2</td>
-<td>Only 2200 supported so far; <a href="https://discourse.ioquake.org/t/what-does-pak0-contain/1097/5">demo version has some caveats</a></td>
+<td>
+<ul>
+  <li>Q3A: supported
+  <li>Q3A Demo: <a href="https://discourse.ioquake.org/t/what-does-pak0-contain/1097/5">has problems</a>
+  <li>Q3TA: packaged, but <a href="https://github.com/dreamer/luxtorpeda/issues/15">#15</a>
+  <li>Q3TA: Demo - not checked
+</ul>
+</td>
 </tr>
 
 <tr>
@@ -107,7 +114,7 @@ Rough priorities:
   <a href="https://steamdb.info/app/22320/">22320</a>
 </td>
 <td><a href="https://github.com/OpenMW/openmw/blob/master/LICENSE">GPLv3</a></td>
-<td><a href="https://github.com/dreamer/luxtorpeda/issues/6">#6</a></td>
+<td><a href="https://github.com/dreamer/luxtorpeda/issues/13">#13</a>; waiting for GitLab CI timeouts to be resolved</td>
 </tr>
 
 <tr>
@@ -123,14 +130,14 @@ Rough priorities:
 </tr>
 
 <tr>
-<td></td>
+<td>✅</td>
 <td>❌</td>
 <td><a href="https://arx-libertatis.org/">Arx Libertatis</a></td>
 <td>
   <a href="https://steamdb.info/app/1700/">1700</a>
 </td>
 <td>GPLv3</td>
-<td><a href="https://github.com/dreamer/luxtorpeda/issues/3">#3</a></td>
+<td></td>
 </tr>
 
 <tr>
