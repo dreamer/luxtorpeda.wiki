@@ -180,6 +180,16 @@ Great list of potential candidates: https://osgameclones.com/
 <tbody>
 
 <tr>
+<td><a href="https://github.com/bibendovsky/bstone">BStone</a></td>
+<td>
+  <a href="https://steamdb.info/app/358190/">358190</a>
+, <a href="https://steamdb.info/app/358310/">358310</a>
+</td>
+<td>GPLv2</td>
+<td>Requires C++14 compiler, CMake 3.1.3, and  SDL v2.0.4</td>
+</tr>
+
+<tr>
 <td><a href="https://github.com/DataRealms/CCOSS">Cortex Command</a></td>
 <td><a href="https://store.steampowered.com/app/209670">209670</a></td>
 <td>AGPLv3</td>
