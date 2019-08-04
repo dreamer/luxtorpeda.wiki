@@ -322,6 +322,27 @@ Great list of potential candidates: https://osgameclones.com/
 <td>Uses SVN :(</td>
 </tr>
 
+<tr>
+<td><a href="http://icculus.org/avp/">AVP</a></td>
+<td><a href="https://steamdb.info/app/3730/">3730</a></td>
+<td>Rebellion; non-commercial</td>
+<td>Git repo disappeared, but code dumps are still available</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/yquake2/yquake2">yquake2</a></td>
+<td><a href="https://steamdb.info/app/2320/">2320</a></td>
+<td>GPLv2</td>
+<td>"In comparison with the original client over 1.500 bugs were fixed."</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/kondrak/vkQuake2">vkQuake2</a></td>
+<td><a href="https://steamdb.info/app/2320/">2320</a></td>
+<td>GPLv2</td>
+<td>"Q2 code v3.21 with additional Vulkan renderer"</td>
+</tr>
+
 <!--
 <tr>
 <td><a href="">Name of the project</a></td>
@@ -336,7 +357,10 @@ Great list of potential candidates: https://osgameclones.com/
 
 ## Closed Source
 
-List of old closed source ports: https://www.liflg.org/?catid=6
+Lists of installers for closed source ports:
+
+* https://www.liflg.org/?catid=6
+* http://icculus.org/~ravage/
 
 <table>
 <thead>
