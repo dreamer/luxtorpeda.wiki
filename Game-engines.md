@@ -331,14 +331,24 @@ Great list of potential candidates: https://osgameclones.com/
 
 <tr>
 <td><a href="https://github.com/yquake2/yquake2">yquake2</a></td>
-<td><a href="https://steamdb.info/app/2320/">2320</a></td>
+<td>
+  <a href="https://steamdb.info/app/2320/">2320</a>
+  <a href="https://steamdb.info/app/2330/">2330</a>
+  <a href="https://steamdb.info/app/2340/">2340</a>
+  <a href="https://steamdb.info/app/9130/">9130</a>
+</td>
 <td>GPLv2</td>
 <td>"In comparison with the original client over 1.500 bugs were fixed."</td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/kondrak/vkQuake2">vkQuake2</a></td>
-<td><a href="https://steamdb.info/app/2320/">2320</a></td>
+<td>
+  <a href="https://steamdb.info/app/2320/">2320</a>
+  <a href="https://steamdb.info/app/2330/">2330</a>
+  <a href="https://steamdb.info/app/2340/">2340</a>
+  <a href="https://steamdb.info/app/9130/">9130</a>
+</td>
 <td>GPLv2</td>
 <td>"Q2 code v3.21 with additional Vulkan renderer"</td>
 </tr>
@@ -346,7 +356,9 @@ Great list of potential candidates: https://osgameclones.com/
 <!--
 <tr>
 <td><a href="">Name of the project</a></td>
-<td><a href="https://steamdb.info/app/666/">666</a></td>
+<td>
+  <a href="https://steamdb.info/app/666/">666</a>
+</td>
 <td>License</td>
 <td>Comments</td>
 </tr>
