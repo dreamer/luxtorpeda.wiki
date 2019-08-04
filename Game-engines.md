@@ -1,4 +1,4 @@
-| ℹ️ | You don't need to ask for permission to edit this page. Hit that "Edit" button!
+| ℹ️ | You don't need to ask for permission to edit this page. Hit that "[edit](/dreamer/luxtorpeda/wiki/Game-engines/_edit)" button!
 |--- |---
 
 1. [Requirements and priorities](#requirements-and-priorities)
@@ -6,13 +6,26 @@
 3. [List of candidates](#list-of-candidates)
     1. [Open source](#open-source)
     2. [Closed source](#closed-source)
-4. [Other]()
+4. [Other](#other)
 
-# Requirements
+# Requirements and priorities
 
-TODO: List requirements
+*There might be exceptions to any rule listed below. The fastest way to see the game you want is to [package it yourself](https://github.com/dreamer/luxtorpeda/wiki/Packaging-tutorial)*.
 
-*basically, needs to: work on Linux, be free/libre, open-source, at least semi-actively maintained, support a Steam game, use Git repo, and work in 64-bit only environment; there might be exceptions*
+**If you need help with porting your game to Linux (including closed source or in development games), [hit us on Discord](https://discord.gg/8mFhUPX).**
+
+Games/engines/projects need to: 
+
+* work on Linux natively (VMs and emulators are more appropriate in separate compatibility tool, like Boxtron)
+* support `x86_64` (we do not support 32-bit, perhaps ever)
+* be at least semi-actively maintained
+
+Rough priorities:
+
+* preferring Libre/Free before others
+* games missing native Linux support on Steam before others
+* preferring Open source before Closed source
+* preferring Git hosted projects before others
 
 # On agenda (WIP and supported engines)
 
