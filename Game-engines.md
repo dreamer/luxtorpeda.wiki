@@ -292,20 +292,6 @@ Great list of potential candidates: https://osgameclones.com/
 </tr>
 
 <tr>
-<td>SWF</td>
-<td>------</td>
-<td>-----</td>
-<td>Some steam games are made with Flash, and are bundled with a flash player</td>
-</tr>
-
-<tr>
-<td>Java</td>
-<td>------</td>
-<td>-----</td>
-<td>Some steam games are made with Java, and are bundled with java</td>
-</tr>
-
-<tr>
 <td><a href="http://uhexen2.sourceforge.net/">Hexen II: Hammer of Thyrion </a></td>
 <td><a href="https://steamdb.info/app/9060/">9060</a></td>
 <td><a href="https://sourceforge.net/p/uhexen2/code/HEAD/tree/trunk/docs/COPYING">GPL</a></td>
@@ -330,15 +316,24 @@ List of old closed source ports: https://www.liflg.org/?catid=6
 
 <table>
 <thead>
-<tr><th>Engine</th><th>App IDs</th><th>License</th><th>Comments</th></tr>
+<tr><th>Game</th><th>App IDs</th><th>Comments, links, etc…</th></tr>
 </thead>
 <tbody>
 
 <tr>
-<td><a href="">Unreal Tournament</a></td>
-<td><a href="https://steamdb.info/app/666/">666</a></td>
-<td>License</td>
-<td>Comments</td>
+<td>Unreal Tournament</td>
+<td><a href="https://steamdb.info/app/13240/">13240</a></td>
+<td>
+<a href="https://www.liflg.org/?catid=6&gameid=51">[liflg]</a>
+</td>
+</tr>
+
+<tr>
+<td>Unreal Tournament 2004</td>
+<td><a href="https://steamdb.info/app/13230/">13230</a></td>
+<td>
+<a href="https://www.liflg.org/?catid=6&gameid=17">[liflg]</a>
+</td>
 </tr>
 
 <!--
@@ -356,3 +351,5 @@ List of old closed source ports: https://www.liflg.org/?catid=6
 # Other
 
 List other suggestions here.
+
+* Some steam games are made with Flash, and are bundled with a flash player. Adobe still has [Adobe Flash Player Projector (64-bit)](https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flash_player_sa_linux.x86_64.tar.gz) available, so it might be used. TODO: list the steam AppIds of games that could be run this way.
