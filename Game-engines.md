@@ -149,24 +149,142 @@ TODO: List requirements
 Great list of potential candidates: https://osgameclones.com/    
 List of old closed source ports: https://www.liflg.org/?catid=6
 
-| Engine | App IDs | License | Comments
-|---     |---      |---      |---          |
-[Cortex Command](https://github.com/DataRealms/CCOSS) | [209670](https://store.steampowered.com/app/209670) | AGPLv3 |
-[dxx-rebirth](https://github.com/dxx-rebirth/dxx-rebirth/) | [273570](https://steamdb.info/app/273570/), [273580](https://steamdb.info/app/273580/) | GPLv3 |
-[Falltergeist](https://github.com/falltergeist/falltergeist) | [38410](https://steamdb.info/app/38410) | GPLv3 | Fallout 1 is planned after release. Fallout 2 doesn't work completely yet. 
-[q3e](https://github.com/ec-/Quake3e) | [2200](https://steamdb.info/app/2200/), [2350](https://steamdb.info/app/2350/) | GPLv2 |
-[JA2 Stracciatella](https://github.com/ja2-stracciatella/ja2-stracciatella) | [12370](https://steamdb.info/app/12370/), [545210](https://steamdb.info/app/545210/) | [Public Domain/SFI-SCLA](https://github.com/ja2-stracciatella/ja2-stracciatella#license) | JA2: UB doesn't work.
-[openage](https://github.com/SFTtech/openage) | [221380](https://store.steampowered.com/app/221380) [356500](https://store.steampowered.com/app/356500) | GPLv3 | 
-[OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | [285330](https://steamdb.info/app/285330/) | [GPLv3](https://github.com/OpenRCT2/OpenRCT2/blob/develop/licence.txt) |
-[RBDOOM-3-BFG](https://github.com/RobertBeckebans/RBDOOM-3-BFG) | [208200](https://store.steampowered.com/app/208200/) | GPLv3 |
-[REGoth](https://github.com/REGoth-project/REGoth-bs) | [65540](https://store.steampowered.com/app/65540/) [39510](https://store.steampowered.com/app/39510/) | MIT |
-[DarkPlaces](http://www.icculus.org/twilight/darkplaces/index.html) | [2310](https://steamdb.info/app/2310/) | GPLv2 |
-[vkQuake](https://github.com/Novum/vkQuake) | [2310](https://steamdb.info/app/2310/) | GPLv2 |
-[Whispers of a Machine AGS engine](https://github.com/josthas/WoaMAGS) | [631570](https://steamdb.info/app/631570/) | Artistic License 2.0 + mixed |
-[xoreos](https://github.com/xoreos/xoreos) | [2760](https://steamdb.info/app/2760/), [7110](https://steamdb.info/app/7110/), [17450](https://steamdb.info/app/17450/), [20900](https://steamdb.info/app/20900/), [32370](https://steamdb.info/app/32370/), [47810](https://steamdb.info/app/47810/), [47900](https://steamdb.info/app/47900/), [208580](https://steamdb.info/app/208580/) | GPLv3 | Games doesn't work completely yet. Neverwinter Nights 2 and Dragon Age II is no longer available to buy from Steam. Not sure about Nevewinter Nights: Enhanced Edition support.
-[ECWolf](https://maniacsvault.net/ecwolf/) | [2270](https://steamdb.info/app/2270/), [9000](https://steamdb.info/app/9000/), [371180](https://steamdb.info/app/371180/) | [GPL](https://maniacsvault.net/ecwolf/wiki/Source_code) | Uses mercurial.
-[Wolf4SDL](https://github.com/mozzwald/wolf4sdl) | [2270](https://steamdb.info/app/2270/), [9000](https://steamdb.info/app/9000/) | ? | Not sure if this is maintained repo; original code was released on several licenses, GPL included but the license in this repo is not GPL. TODO Debian packages GPL-compatible version - check that.
-[Shockolate](https://github.com/Interrupt/systemshock) | [410700](https://steamdb.info/app/410700/) | GPLv3 |
-SWF| ------ | ----- | Some steam games are made with Flash, and are bundled with a flash player
-Java| ------ | ----- | Some steam games are made with Java, and are bundled with java
-[Hexen II: Hammer of Thyrion ](http://uhexen2.sourceforge.net/) | [9060](https://steamdb.info/app/9060/) | [GPL](https://sourceforge.net/p/uhexen2/code/HEAD/tree/trunk/docs/COPYING) | Uses SVN :(
+<table>
+<thead>
+<tr><th>Engine</th><th>App IDs</th><th>License</th><th>Comments</th></tr>
+</thead>
+<tbody>
+
+<tr>
+<td><a href="https://github.com/DataRealms/CCOSS">Cortex Command</a></td>
+<td><a href="https://store.steampowered.com/app/209670">209670</a></td>
+<td>AGPLv3</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/dxx-rebirth/dxx-rebirth/">dxx-rebirth</a></td>
+<td><a href="https://steamdb.info/app/273570/">273570</a>, <a href="https://steamdb.info/app/273580/">273580</a></td>
+<td>GPLv3</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/falltergeist/falltergeist">Falltergeist</a></td>
+<td><a href="https://steamdb.info/app/38410">38410</a></td>
+<td>GPLv3</td>
+<td>Fallout 1 is planned after release. Fallout 2 doesn't work completely yet.</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/ec-/Quake3e">q3e</a></td>
+<td><a href="https://steamdb.info/app/2200/">2200</a>, <a href="https://steamdb.info/app/2350/">2350</a></td>
+<td>GPLv2</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/ja2-stracciatella/ja2-stracciatella">JA2 Stracciatella</a></td>
+<td><a href="https://steamdb.info/app/12370/">12370</a>, <a href="https://steamdb.info/app/545210/">545210</a></td>
+<td><a href="https://github.com/ja2-stracciatella/ja2-stracciatella#license">Public Domain/SFI-SCLA</a></td>
+<td>JA2: UB doesn't work.</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/SFTtech/openage">openage</a></td>
+<td><a href="https://store.steampowered.com/app/221380">221380</a> <a href="https://store.steampowered.com/app/356500">356500</a></td>
+<td>GPLv3</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/OpenRCT2/OpenRCT2">OpenRCT2</a></td>
+<td><a href="https://steamdb.info/app/285330/">285330</a></td>
+<td><a href="https://github.com/OpenRCT2/OpenRCT2/blob/develop/licence.txt">GPLv3</a></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/RobertBeckebans/RBDOOM-3-BFG">RBDOOM-3-BFG</a></td>
+<td><a href="https://store.steampowered.com/app/208200/">208200</a></td>
+<td>GPLv3</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/REGoth-project/REGoth-bs">REGoth</a></td>
+<td><a href="https://store.steampowered.com/app/65540/">65540</a> <a href="https://store.steampowered.com/app/39510/">39510</a></td>
+<td>MIT</td>
+</tr>
+
+<tr>
+<td><a href="http://www.icculus.org/twilight/darkplaces/index.html">DarkPlaces</a></td>
+<td><a href="https://steamdb.info/app/2310/">2310</a></td>
+<td>GPLv2</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/Novum/vkQuake">vkQuake</a></td>
+<td><a href="https://steamdb.info/app/2310/">2310</a></td>
+<td>GPLv2</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/josthas/WoaMAGS">Whispers of a Machine AGS engine</a></td>
+<td><a href="https://steamdb.info/app/631570/">631570</a></td>
+<td>Artistic License 2.0 + mixed</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/xoreos/xoreos">xoreos</a></td>
+<td><a href="https://steamdb.info/app/2760/">2760</a>, <a href="https://steamdb.info/app/7110/">7110</a>, <a href="https://steamdb.info/app/17450/">17450</a>, <a href="https://steamdb.info/app/20900/">20900</a>, <a href="https://steamdb.info/app/32370/">32370</a>, <a href="https://steamdb.info/app/47810/">47810</a>, <a href="https://steamdb.info/app/47900/">47900</a>, <a href="https://steamdb.info/app/208580/">208580</a></td>
+<td>GPLv3</td>
+<td>Games doesn't work completely yet. Neverwinter Nights 2 and Dragon Age II is no longer available to buy from Steam. Not sure about Nevewinter Nights: Enhanced Edition support.</td>
+</tr>
+
+<tr>
+<td><a href="https://maniacsvault.net/ecwolf/">ECWolf</a></td>
+<td><a href="https://steamdb.info/app/2270/">2270</a>, <a href="https://steamdb.info/app/9000/">9000</a>, <a href="https://steamdb.info/app/371180/">371180</a></td>
+<td><a href="https://maniacsvault.net/ecwolf/wiki/Source_code">GPL</a></td>
+<td>Uses mercurial.</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mozzwald/wolf4sdl">Wolf4SDL</a></td>
+<td><a href="https://steamdb.info/app/2270/">2270</a>, <a href="https://steamdb.info/app/9000/">9000</a></td>
+<td>?</td>
+<td>Not sure if this is maintained repo; original code was released on several licenses, GPL included but the license in this repo is not GPL. TODO Debian packages GPL-compatible version - check that.</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/Interrupt/systemshock">Shockolate</a></td>
+<td><a href="https://steamdb.info/app/410700/">410700</a></td>
+<td>GPLv3</td>
+</tr>
+
+<tr>
+<td>SWF</td>
+<td>------</td>
+<td>-----</td>
+<td>Some steam games are made with Flash, and are bundled with a flash player</td>
+</tr>
+
+<tr>
+<td>Java</td>
+<td>------</td>
+<td>-----</td>
+<td>Some steam games are made with Java, and are bundled with java</td>
+</tr>
+
+<tr>
+<td><a href="http://uhexen2.sourceforge.net/">Hexen II: Hammer of Thyrion </a></td>
+<td><a href="https://steamdb.info/app/9060/">9060</a></td>
+<td><a href="https://sourceforge.net/p/uhexen2/code/HEAD/tree/trunk/docs/COPYING">GPL</a></td>
+<td>Uses SVN :(</td>
+</tr>
+
+<!--
+<tr>
+<td><a href="">Name of the project</a></td>
+<td><a href="https://steamdb.info/app/666/">666</a></td>
+<td>License</td>
+<td>Comments</td>
+</tr>
+-->
+
+</tbody>
+</table>
