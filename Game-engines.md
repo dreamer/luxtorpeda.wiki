@@ -345,6 +345,14 @@ List of old closed source ports: https://www.liflg.org/?catid=6
 <tbody>
 
 <tr>
+<td>Unreal Gold</td>
+<td><a href="https://steamdb.info/app/13250/">13250</a></td>
+<td>
+<a href="https://icculus.org/~ravage/unreal/unrealgold/">[icculus]</a>
+</td>
+</tr>
+
+<tr>
 <td>Unreal Tournament</td>
 <td><a href="https://steamdb.info/app/13240/">13240</a></td>
 <td>
