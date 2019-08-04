@@ -10,7 +10,7 @@
 
 # Requirements and priorities
 
-*There might be exceptions to any rule listed below. The fastest way to see the game you want is to [package it yourself](https://github.com/dreamer/luxtorpeda/wiki/Packaging-tutorial)*.
+*There might be exceptions to any rule listed below. The fastest way to see the game you want supported is to [package it yourself](https://github.com/dreamer/luxtorpeda/wiki/Packaging-tutorial)*.
 
 **If you need help with porting your game to Linux (including closed source or in development games), [hit us on Discord](https://discord.gg/8mFhUPX).**
 
