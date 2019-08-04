@@ -192,12 +192,12 @@ Great list of potential candidates: https://osgameclones.com/
 <tr>
 <td><a href="http://clonekeenplus.sourceforge.net/download.php">Commander Genius</a></td>
 <td>
-"<a href="https://steamdb.info/app/9180/">9180</a>
+  <a href="https://steamdb.info/app/9180/">9180</a>
 , <a href="https://steamdb.info/app/2220/">2220</a>
 , <a href="https://steamdb.info/app/2230/">2230</a>
 , <a href="https://steamdb.info/app/2240/">2240</a>
 , <a href="https://steamdb.info/app/2250/">2250</a>
-, <a href="https://steamdb.info/app/2260/">2260</a>"
+, <a href="https://steamdb.info/app/2260/">2260</a>
 </td>
 <td>GPLv2</td>
 <td></td>
