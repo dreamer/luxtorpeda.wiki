@@ -1,10 +1,20 @@
-## Requirements
+| ℹ️ | You don't need to ask for permission to edit this page. Hit that "Edit" button!
+|--- |---
+
+1. [Requirements and priorities](#requirements-and-priorities)
+2. [Packages on agenda and WIP](#on-agenda-wip-and-supported-engines)
+3. [List of candidates](#list-of-candidates)
+    1. [Open source](#open-source)
+    2. [Closed source](#closed-source)
+4. [Other]()
+
+# Requirements
 
 TODO: List requirements
 
 *basically, needs to: work on Linux, be free/libre, open-source, at least semi-actively maintained, support a Steam game, use Git repo, and work in 64-bit only environment; there might be exceptions*
 
-### On agenda (WIP and supported engines)
+# On agenda (WIP and supported engines)
 
 **P** - Engine packaged already    
 **R** - Requires only Steam Runtime (no additional dependencies)
@@ -144,10 +154,11 @@ TODO: List requirements
 </tbody>
 </table>
 
-### List of candidates
+# List of candidates
+
+## Open Source
 
 Great list of potential candidates: https://osgameclones.com/    
-List of old closed source ports: https://www.liflg.org/?catid=6
 
 <table>
 <thead>
@@ -299,3 +310,36 @@ List of old closed source ports: https://www.liflg.org/?catid=6
 
 </tbody>
 </table>
+
+## Closed Source
+
+List of old closed source ports: https://www.liflg.org/?catid=6
+
+<table>
+<thead>
+<tr><th>Engine</th><th>App IDs</th><th>License</th><th>Comments</th></tr>
+</thead>
+<tbody>
+
+<tr>
+<td><a href="">Unreal Tournament</a></td>
+<td><a href="https://steamdb.info/app/666/">666</a></td>
+<td>License</td>
+<td>Comments</td>
+</tr>
+
+<!--
+<tr>
+<td><a href="">Name of the project</a></td>
+<td><a href="https://steamdb.info/app/666/">666</a></td>
+<td>License</td>
+<td>Comments</td>
+</tr>
+-->
+
+</tbody>
+</table>
+
+# Other
+
+List other suggestions here.
