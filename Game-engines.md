@@ -159,12 +159,14 @@ List of old closed source ports: https://www.liflg.org/?catid=6
 <td><a href="https://github.com/DataRealms/CCOSS">Cortex Command</a></td>
 <td><a href="https://store.steampowered.com/app/209670">209670</a></td>
 <td>AGPLv3</td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/dxx-rebirth/dxx-rebirth/">dxx-rebirth</a></td>
 <td><a href="https://steamdb.info/app/273570/">273570</a>, <a href="https://steamdb.info/app/273580/">273580</a></td>
 <td>GPLv3</td>
+<td></td>
 </tr>
 
 <tr>
@@ -178,6 +180,7 @@ List of old closed source ports: https://www.liflg.org/?catid=6
 <td><a href="https://github.com/ec-/Quake3e">q3e</a></td>
 <td><a href="https://steamdb.info/app/2200/">2200</a>, <a href="https://steamdb.info/app/2350/">2350</a></td>
 <td>GPLv2</td>
+<td></td>
 </tr>
 
 <tr>
@@ -191,42 +194,49 @@ List of old closed source ports: https://www.liflg.org/?catid=6
 <td><a href="https://github.com/SFTtech/openage">openage</a></td>
 <td><a href="https://store.steampowered.com/app/221380">221380</a> <a href="https://store.steampowered.com/app/356500">356500</a></td>
 <td>GPLv3</td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/OpenRCT2/OpenRCT2">OpenRCT2</a></td>
 <td><a href="https://steamdb.info/app/285330/">285330</a></td>
 <td><a href="https://github.com/OpenRCT2/OpenRCT2/blob/develop/licence.txt">GPLv3</a></td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/RobertBeckebans/RBDOOM-3-BFG">RBDOOM-3-BFG</a></td>
 <td><a href="https://store.steampowered.com/app/208200/">208200</a></td>
 <td>GPLv3</td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/REGoth-project/REGoth-bs">REGoth</a></td>
 <td><a href="https://store.steampowered.com/app/65540/">65540</a> <a href="https://store.steampowered.com/app/39510/">39510</a></td>
 <td>MIT</td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="http://www.icculus.org/twilight/darkplaces/index.html">DarkPlaces</a></td>
 <td><a href="https://steamdb.info/app/2310/">2310</a></td>
 <td>GPLv2</td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/Novum/vkQuake">vkQuake</a></td>
 <td><a href="https://steamdb.info/app/2310/">2310</a></td>
 <td>GPLv2</td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/josthas/WoaMAGS">Whispers of a Machine AGS engine</a></td>
 <td><a href="https://steamdb.info/app/631570/">631570</a></td>
 <td>Artistic License 2.0 + mixed</td>
+<td></td>
 </tr>
 
 <tr>
@@ -254,6 +264,7 @@ List of old closed source ports: https://www.liflg.org/?catid=6
 <td><a href="https://github.com/Interrupt/systemshock">Shockolate</a></td>
 <td><a href="https://steamdb.info/app/410700/">410700</a></td>
 <td>GPLv3</td>
+<td></td>
 </tr>
 
 <tr>
