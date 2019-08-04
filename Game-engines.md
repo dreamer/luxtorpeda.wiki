@@ -196,7 +196,7 @@ Rough priorities:
 
 Great list of potential candidates: https://osgameclones.com/    
 
-*Append new entries at the end of the table*
+*Append new entries at the end of the table; links to source code and steamdb are essential.*
 
 <table>
 <thead>
