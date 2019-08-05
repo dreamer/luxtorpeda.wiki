@@ -137,7 +137,7 @@ Rough priorities:
   <a href="https://steamdb.info/app/1700/">1700</a>
 </td>
 <td>GPLv3</td>
-<td></td>
+<td>Packaged, but requires manual steps to run.</td>
 </tr>
 
 <tr>
