@@ -318,7 +318,7 @@ Great list of potential candidates: https://osgameclones.com/
   <a href="https://store.steampowered.com/app/39510/">39510</a>
 </td>
 <td>MIT</td>
-<td></td>
+<td> Games don't work completely yet</td>
 </tr>
 
 <tr>
@@ -362,7 +362,7 @@ Great list of potential candidates: https://osgameclones.com/
 </td>
 <td>GPLv3</td>
 <td>
-Games doesn't work completely yet. Neverwinter Nights 2 and Dragon Age II is
+Games don't work completely yet. Neverwinter Nights 2 and Dragon Age II is
 no longer available to buy from Steam. Not sure about Nevewinter Nights:
 Enhanced Edition support.
 </td>
