@@ -440,6 +440,24 @@ Enhanced Edition support.
 <td>"Q2 code v3.21 with additional Vulkan renderer"</td>
 </tr>
 
+<tr>
+<td><a href="https://openrw.org/">OpenRW</a></td>
+<td>
+  <a href="https://steamdb.info/app/12100/">12100</a>
+</td>
+<td>GPLv3</td>
+<td>GTA III!</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/OpenXRay/xray-16">OpenXRay</a></td>
+<td>
+  <a href="https://steamdb.info/app/41700/">41700</a>
+</td>
+<td>BSD-like</td>
+<td>S.T.A.L.K.E.R.</td>
+</tr>
+
 <!--
 <tr>
 <td><a href="">Name of the project</a></td>
