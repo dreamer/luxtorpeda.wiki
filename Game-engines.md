@@ -455,7 +455,7 @@ Enhanced Edition support.
   <a href="https://steamdb.info/app/41700/">41700</a>
 </td>
 <td>BSD-like</td>
-<td>S.T.A.L.K.E.R.</td>
+<td>S.T.A.L.K.E.R. Requires at least gcc 8.0 to compile.</td>
 </tr>
 
 <!--
