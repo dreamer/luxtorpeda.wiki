@@ -1,5 +1,6 @@
 * https://hub.docker.com/r/luxtorpeda/steam-runtime-amd64-beta/tags
 * Instructions how to re-create the image are in [luxtorpeda/runtime](https://gitlab.com/luxtorpeda/runtime) repo
+* repo used: http://repo.steampowered.com/
 
 The latest image release is `luxtorpeda/steam-runtime-amd64-beta:lux-190808-1`.
 
