@@ -28,7 +28,7 @@ TODO Create separate page describing initial Docker setup; until then following 
 3. Run bootstrap script inside the newly cloned repo:
 
        $ cd opengame-x
-       $ ./bootstrap/start.py
+       $ ./bootstrap/update
 
     The script will ask you to confirm the package name and ask for Steam AppIds this game will be used for. AppIds should be a list of space-separated numbers, e.g. `12340 56780`. Bootstrap script will create several files:
 
