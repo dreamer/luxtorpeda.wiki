@@ -22,7 +22,7 @@ The tool itself is used for automatically installing and downloading game packag
 
 [Luxtorpeda Organization on DockerHub](https://cloud.docker.com/u/luxtorpeda/), [Docker images](https://hub.docker.com/r/luxtorpeda/steam-runtime-amd64-beta/tags)
 
-This is standard [Valve's Steam Runtime](https://github.com/ValveSoftware/steam-runtime) Docker image pre-built and published for everyone to use; in the future it will include additional software to accomodate building Luxtorpeda packages.
+This is [Valve's Steam Runtime](https://github.com/ValveSoftware/steam-runtime) Docker image pre-built and published on DockerHub with some additional build-time dependencies included. More detailed information in [Docker Image](https://github.com/dreamer/luxtorpeda/wiki/Docker-Image) article.
 
 ### Packages and build infrastructure
 
