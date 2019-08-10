@@ -183,6 +183,17 @@ Rough priorities:
 <td>Non-libre, non-commercial license. Probably ok to be distributed, but needs to be investigated; <a href="https://github.com/dreamer/luxtorpeda/issues/7">#7</a></td>
 </tr>
 
+<tr>
+<td></td>
+<td>?</td>
+<td><a href="https://openrct2.io/">Open RCT2</a></td>
+<td>
+<a href="https://steamdb.info/app/285330">285330</a>
+</td>
+<td>GPLv3</td>
+<td><a href="https://github.com/dreamer/luxtorpeda/issues/18">#18</a></td>
+</tr>
+
 <!--
 <tr>
 <td></td> ← packaged?
@@ -290,15 +301,6 @@ Great list of potential candidates: https://osgameclones.com/
   <a href="https://store.steampowered.com/app/356500">356500</a>
 </td>
 <td>GPLv3</td>
-<td></td>
-</tr>
-
-<tr>
-<td><a href="https://github.com/OpenRCT2/OpenRCT2">OpenRCT2</a></td>
-<td>
-  <a href="https://steamdb.info/app/285330/">285330</a>
-</td>
-<td><a href="https://github.com/OpenRCT2/OpenRCT2/blob/develop/licence.txt">GPLv3</a></td>
 <td></td>
 </tr>
 
