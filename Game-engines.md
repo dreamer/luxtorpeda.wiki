@@ -329,7 +329,7 @@ Great list of potential candidates: https://osgameclones.com/
   <a href="https://steamdb.info/app/2310/">2310</a>
 </td>
 <td>GPLv2</td>
-<td></td>
+<td>For SP. Uses SVN :(</td>
 </tr>
 
 <tr>
@@ -338,7 +338,16 @@ Great list of potential candidates: https://osgameclones.com/
   <a href="https://steamdb.info/app/2310/">2310</a>
 </td>
 <td>GPLv2</td>
-<td></td>
+<td>For SP.</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/ezQuake/ezquake-source">ezQuake</a></td>
+<td>
+  <a href="https://steamdb.info/app/2310/">2310</a>
+</td>
+<td>GPLv2</td>
+<td>For MP. This is THE client used by QuakeWorld / Quake MP community. nQuake is an installer for ezQuake.</td>
 </tr>
 
 <tr>
