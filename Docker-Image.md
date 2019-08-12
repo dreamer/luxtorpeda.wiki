@@ -2,7 +2,7 @@
 * Instructions how to re-create the image are in [luxtorpeda/runtime](https://gitlab.com/luxtorpeda/runtime) repo
 * repo used: http://repo.steampowered.com/
 
-The latest image release is `luxtorpeda/steam-runtime-amd64-beta:lux-190808-1`.
+The latest image release is `luxtorpeda/steam-runtime-amd64-beta:lux-190812-1`.
 
 Compared to vanilla Docker image from Valve it contains additional packages:
 
@@ -15,6 +15,8 @@ Compared to vanilla Docker image from Valve it contains additional packages:
 * `tree`
 * `unzip`
 * `yasm`
+* `zip`
+* `libgnutls-dev`
 
 GCC is set as default compiler for C and C++:
 
