@@ -21,7 +21,7 @@ TODO Create separate page describing initial Docker setup; until then following 
 
 2. Clone [package-template](https://gitlab.com/luxtorpeda/package-template) repository from GitLab with few convenience options, using our selected name:
 
-       $ git clone git@gitlab.com:luxtorpeda/package-template.git -o template opengame-x
+       $ git clone git@gitlab.com:luxtorpeda/packages/template.git -o template opengame-x
 
     This will clone the template repository, name remote `template` (instead of default `origin` - this will be useful later) and name the local directory `opengame-x`.
 
