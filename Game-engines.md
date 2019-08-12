@@ -185,13 +185,16 @@ Rough priorities:
 
 <tr>
 <td></td>
-<td>?</td>
+<td>❌</td>
 <td><a href="https://openrct2.io/">Open RCT2</a></td>
 <td>
 <a href="https://steamdb.info/app/285330">285330</a>
 </td>
 <td>GPLv3</td>
-<td><a href="https://github.com/dreamer/luxtorpeda/issues/18">#18</a></td>
+<td>
+<a href="https://github.com/dreamer/luxtorpeda/issues/18">#18</a>;
+needs <code>jansson</code> and <code>libzip</code>
+</td>
 </tr>
 
 <!--
