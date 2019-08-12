@@ -54,9 +54,25 @@ TODO Create separate page describing initial Docker setup; until then following 
 
 4. Add source code of game engine as Git submodule named `source`.
 
-       $ git submodule add URL source
+   If source code of an engine is already included in [luxtorpeda/mirrors/](https://gitlab.com/luxtorpeda/mirrors/) then use relative address `../../mirrors/<project-name>.git`:
 
-   TODO: explain why relative modules are needed, normal urls are ok initially; describe how to optionally add submodule with reference, describe how to commit the submodule
+       $ git submodule add ../../mirrors/opengame-x.git source
+
+   Otherwise, send a request for mirroring to the Luxtorpeda maintainers, but in the meantime you
+   can start work using absolute url:
+
+       $ git submodule add <project-url> source
+
+   Then, commit new submodule:
+
+       $ git commit -m "Add source submodule"
+
+   Relative submodule urls are preferred over absolute ones for multiple reasons:
+
+     * Makes project more independent from specific hosting provider
+     * Provides backup of upstream repo
+     * Faster CI builds
+     * We can use it for patch management (in case we need to modify sources a bit to make them work with Steam)
 
 
 5. TODO: describe; create repo on GitLab, set it as origin and push (perhaps this should happen before step 4 to make it easier to handle relative submodules)
