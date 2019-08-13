@@ -86,13 +86,13 @@ Rough priorities:
 
 <tr>
 <td></td>
-<td>?</td>
+<td>✅</td>
 <td><a href="https://github.com/eternalcodes/EternalJK">EternalJK</a></td>
 <td>
   <a href="https://steamdb.info/app/6020/">6020</a>
 </td>
 <td>GPLv2</td>
-<td>To be used for MP only</td>
+<td>To be used for MP only; no extra runtime dependencies; <code>7za</code> is a build-time dependency (patched out for now)</td>
 </tr>
 
 <tr>
