@@ -193,8 +193,20 @@ Rough priorities:
 <td>GPLv3</td>
 <td>
 <a href="https://github.com/dreamer/luxtorpeda/issues/18">#18</a>;
-needs <code>jansson</code> and <code>libzip</code>
+needs <code>jansson</code>, <code>libzip</code>, and <code>libicu</code>
 </td>
+</tr>
+
+<tr>
+<td></td>
+<td>❌</td>
+<td><a href="https://github.com/REGoth-project/REGoth-bs">REGoth</a></td>
+<td>
+  <a href="https://store.steampowered.com/app/39510/">39510</a>
+  <a href="https://store.steampowered.com/app/65540/">65540</a>
+</td>
+<td>MIT</td>
+<td>Not playable yet. Needs <code>libicu</code> and several other libraries.</td>
 </tr>
 
 <!--
@@ -314,16 +326,6 @@ Great list of potential candidates: https://osgameclones.com/
 </td>
 <td>GPLv3</td>
 <td></td>
-</tr>
-
-<tr>
-<td><a href="https://github.com/REGoth-project/REGoth-bs">REGoth</a></td>
-<td>
-  <a href="https://store.steampowered.com/app/65540/">65540</a>
-  <a href="https://store.steampowered.com/app/39510/">39510</a>
-</td>
-<td>MIT</td>
-<td> Games don't work completely yet</td>
 </tr>
 
 <tr>
