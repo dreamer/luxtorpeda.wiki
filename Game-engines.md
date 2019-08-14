@@ -168,7 +168,8 @@ Rough priorities:
 <td>GPLv3</td>
 <td>
 <a href="https://zdoom.org/wiki/Category:Supported_games">Full list of supported games</a>;
-2370 broken (broken wad AND gzdoom bug); 9160 does not work out of the box; 317040 TBD.
+9160 does not work out of the box; 317040 TBD; Vulkan renderer crashes on exit;
+<a href="https://github.com/dreamer/luxtorpeda/issues?q=is%3Aissue+is%3Aopen+label%3Agzdoom">other gzdoom issues</a>
 </td>
 </tr>
 
