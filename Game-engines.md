@@ -66,7 +66,7 @@ Rough priorities:
 <ul>
   <li>Q3A: supported
   <li>Q3A Demo: <a href="https://discourse.ioquake.org/t/what-does-pak0-contain/1097/5">has problems</a>
-  <li>Q3TA: packaged, but <a href="https://github.com/dreamer/luxtorpeda/issues/15">#15</a>
+  <li>Q3TA: supported
   <li>Q3TA: Demo - not checked
 </ul>
 </td>
@@ -85,7 +85,7 @@ Rough priorities:
 </tr>
 
 <tr>
-<td></td>
+<td>✅</td>
 <td>✅</td>
 <td><a href="https://github.com/eternalcodes/EternalJK">EternalJK</a></td>
 <td>
