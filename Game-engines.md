@@ -475,6 +475,13 @@ Enhanced Edition support.
 <td>S.T.A.L.K.E.R. Requires at least gcc 8.0 to compile.</td>
 </tr>
 
+<tr>
+<td><a href="https://github.com/OpenApoc/OpenApoc">OpenApoc</a></td>
+<td><a href="https://steamdb.info/app/7660/">7660</a></td>
+<td>MIT</td>
+<td>X-COM: Apocalypse</td>
+</tr>
+
 <!--
 <tr>
 <td><a href="">Name of the project</a></td>
@@ -525,22 +532,6 @@ Lists of installers for closed source ports:
 <a href="https://www.liflg.org/?catid=6&gameid=17">[liflg]</a>
 </td>
 </tr>
-
-<tr>
-<td><a href="https://github.com/OpenApoc/OpenApoc">OpenApoc</a></td>
-<td><a href="https://steamdb.info/app/7660/">7660</a></td>
-<td>MIT</td>
-<td>X-COM: Apocalypse</td>
-</tr>
-
-<!--
-<tr>
-<td><a href="">Name of the project</a></td>
-<td><a href="https://steamdb.info/app/666/">666</a></td>
-<td>License</td>
-<td>Comments</td>
-</tr>
--->
 
 </tbody>
 </table>
