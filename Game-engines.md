@@ -14,7 +14,7 @@
 
 **If you need help with porting your game to Linux (including closed source or in development games), [hit us on Discord](https://discord.gg/8mFhUPX).**
 
-Games/engines/projects need to: 
+Games/engines/projects need to:
 
 * work on Linux natively (VMs and emulators are more appropriate in separate compatibility tool, like Boxtron)
 * support `x86_64` (we do not support 32-bit, perhaps ever)
@@ -228,7 +228,7 @@ needs <code>jansson</code>, <code>libzip</code>, and <code>libicu</code>
 
 ## Open Source
 
-Great list of potential candidates: https://osgameclones.com/    
+Great list of potential candidates: https://osgameclones.com/ and https://en.wikipedia.org/wiki/List_of_open-source_video_games
 
 *Append new entries at the end of the table; links to source code and steamdb are essential.*
 
@@ -327,6 +327,15 @@ Great list of potential candidates: https://osgameclones.com/
 </td>
 <td>GPLv3</td>
 <td></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/MafiaHub/MafiaUnity">MafiaUnity</a>, <a href="https://github.com/MafiaHub/OpenMF-Archived">OpenMF-Archived</a></td>
+<td>
+  <a href="https://store.steampowered.com/app/40990/">40990</a>
+</td>
+<td>GPLv3</td>
+<td>MafiaUnity is Unity-based port, OpenMF was C++</td>
 </tr>
 
 <tr>
@@ -500,8 +509,9 @@ Enhanced Edition support.
 
 Lists of installers for closed source ports:
 
-* https://www.liflg.org/?catid=6
-* http://icculus.org/~ravage/
+* https://www.liflg.org/
+* https://icculus.org/~ravage/
+* http://zerowing.idsoftware.com/
 
 <table>
 <thead>
@@ -540,8 +550,16 @@ Lists of installers for closed source ports:
 
 List other suggestions here.
 
-* Some steam games are made with Flash, and are bundled with a flash player. Adobe still has [Adobe Flash Player Projector (64-bit)](https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flash_player_sa_linux.x86_64.tar.gz) available, so it might be used. TODO: list the steam AppIds of games that could be run this way.
+* Some Steam games are made with Flash, and are bundled with a Flash Player. Adobe still has [Adobe Flash Player Projector (64-bit)](https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flash_player_sa_linux.x86_64.tar.gz) available, so it might be used. TODO: list the Steam AppIds of games that could be run this way. https://pcgamingwiki.com/wiki/Engine:Flash
 
-* Some steam games are made with java, and are bundled with java. TODO: list the AppIds of games that could be run this way.
+* Some Steam games based on Adobe AIR https://pcgamingwiki.com/wiki/Engine:Adobe_AIR
 
-* Some more candidates can be found by scouring through this list: https://steam.fandom.com/wiki/List_of_DRM-free_games
+* Some Steam games are made with Java, and are bundled with Java. TODO: list the AppIds of games that could be run this way. https://pcgamingwiki.com/wiki/Engine:LWJGL
+
+* Some Unity Games, especially Unity 4 when in comes to Windows, most notably [My Summer Car](https://steamcommunity.com/app/516750/discussions/2/154644705028276893/) and [Jalopy](https://steamcommunity.com/app/446020/discussions/0/135510669593970925/). More info on this [GamingOnLinux](https://www.gamingonlinux.com/wiki/Unity_Games_Working_On_Linux_(User_Ported)) and [https://pcgamingwiki.com/wiki/Engine:Unity#Manually_port_the_game_to_Linux](PCGW). 64-bit executables could potentially be used even for 32-bit games, as long as OpenGL and/or Vulkan (and OpenGL ES?) are supported. "Porting" from Mac depots could be option too. https://pcgamingwiki.com/wiki/Engine:LWJGL
+
+* Some more candidates can be found by scouring through this list: https://steam.fandom.com/wiki/List_of_DRM-free_games and https://pcgamingwiki.com/wiki/The_Big_List_of_DRM-Free_Games_on_Steam
+
+* Steam games missing Linux ports with data from those other sources? https://www.gamingonlinux.com/wiki/Steam_Games_Missing_Linux_Ports
+
+* Other emulators for games that are bundling ROMs? E.g. https://steamdb.info/app/34270/depots/ (have Linux version)
