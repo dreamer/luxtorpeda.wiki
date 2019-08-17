@@ -477,15 +477,6 @@ Enhanced Edition support.
 </tr>
 
 <tr>
-<td><a href="https://openrct2.org/">OpenRTC</a></td>
-<td>
-  <a href="https://steamdb.info/app/285330/">285330</a>
-</td>
-<td>GPLv3</td>
-<td>RollerCoaster Tycoon 1 scenarios should be loadable in RTC2</td>
-</tr>
-
-<tr>
 <td><a href="https://openrw.org/">OpenRW</a></td>
 <td>
   <a href="https://steamdb.info/app/12100/">12100</a>
