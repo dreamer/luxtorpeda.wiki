@@ -492,7 +492,7 @@ Enhanced Edition support.
   <a href="https://steamdb.info/app/20510/">20510</a>
 </td>
 <td>BSD-like</td>
-<td>S.T.A.L.K.E.R.: Call of Pripyat works, Clear Sky us in Beta, Shadow of Chernobyl not yet launches. Requires at least GCC 8.0 to compile.</td>
+<td>S.T.A.L.K.E.R.: Call of Pripyat works, Clear Sky is in Beta, Shadow of Chernobyl not yet launches. Requires at least GCC 8.0 to compile.</td>
 </tr>
 
 <tr>
