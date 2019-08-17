@@ -306,7 +306,7 @@ Great list of potential candidates: https://osgameclones.com/ and https://en.wik
   <a href="https://steamdb.info/app/38410">38410</a>
 </td>
 <td>GPLv3</td>
-<td>Fallout 1 is planned after release. Fallout 2 doesn't work completely yet.</td>
+<td>Fallout 2 doesn't work completely yet. Fallout 1 is planned after release.</td>
 </tr>
 
 <tr>
@@ -489,9 +489,10 @@ Enhanced Edition support.
 <td><a href="https://github.com/OpenXRay/xray-16">OpenXRay</a></td>
 <td>
   <a href="https://steamdb.info/app/41700/">41700</a>
+  <a href="https://steamdb.info/app/20510/">20510</a>
 </td>
 <td>BSD-like</td>
-<td>S.T.A.L.K.E.R. Requires at least gcc 8.0 to compile.</td>
+<td>S.T.A.L.K.E.R.: Call of Pripyat works, Clear Sky us in Beta, Shadow of Chernobyl not yet launches. Requires at least GCC 8.0 to compile.</td>
 </tr>
 
 <tr>
