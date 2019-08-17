@@ -142,7 +142,7 @@ Rough priorities:
 
 <tr>
 <td>✅</td>
-<td>✅</td> 
+<td>✅</td>
 <td><a href="https://github.com/iortcw/iortcw">iorctw</a></td>
 <td>
   <a href="https://steamdb.info/app/9010/">9010</a>
@@ -208,6 +208,25 @@ needs <code>jansson</code>, <code>libzip</code>, and <code>libicu</code>
 </td>
 <td>MIT</td>
 <td>Not playable yet. Needs <code>libicu</code> and several other libraries.</td>
+</tr>
+
+<tr>
+<td>✅</td>
+<td>✅</td>
+<td><a href="https://github.com/Novum/vkQuake">vkQuake</a></td>
+<td>
+<a href="https://steamdb.info/app/2310">2310</a>
+<a href="https://steamdb.info/app/9040">9040</a>
+<a href="https://steamdb.info/app/9030">9030</a>
+</td>
+<td>GPLv2</td>
+<td>
+<ul>
+  <li>Quake (Single-player): supported
+  <li>Quake Mission Pack 1: TBD
+  <li>Quake Mission Pack 2: TBD
+</ul>
+</td>
 </tr>
 
 <!--
@@ -345,15 +364,6 @@ Great list of potential candidates: https://osgameclones.com/ and https://en.wik
 </td>
 <td>GPLv2</td>
 <td>For SP. Uses SVN :(</td>
-</tr>
-
-<tr>
-<td><a href="https://github.com/Novum/vkQuake">vkQuake</a></td>
-<td>
-  <a href="https://steamdb.info/app/2310/">2310</a>
-</td>
-<td>GPLv2</td>
-<td>For SP.</td>
 </tr>
 
 <tr>
