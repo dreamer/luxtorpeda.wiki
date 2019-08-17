@@ -501,6 +501,20 @@ Enhanced Edition support.
 <td>X-COM: Apocalypse</td>
 </tr>
 
+<tr>
+<td><a href="https://gitlab.com/BlackPhrase/sugarbombengine">sugarbombengine</a></td>
+<td>
+  <a href="https://steamdb.info/app/22370/">22370</a>
+  <a href="https://steamdb.info/app/22380/">22380</a>
+</td>
+<td>GPLv3</td>
+<td>
+<a href="https://www.moddb.com/games/f3bfg">Fallout 3 + NV</a>. TODO: list all duplicate appids Bethesda used to release these games as well.
+</td>
+</tr>
+
+
+
 <!--
 <tr>
 <td><a href="">Name of the project</a></td>
