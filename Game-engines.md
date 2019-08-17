@@ -398,8 +398,8 @@ Great list of potential candidates: https://osgameclones.com/ and https://en.wik
 </td>
 <td>GPLv3</td>
 <td>
-Games don't work completely yet. Neverwinter Nights 2 and Dragon Age II is
-no longer available to buy from Steam. Not sure about Nevewinter Nights:
+Games don't work completely yet. Neverwinter Nights 2 and Dragon Age II are
+no longer available to buy from Steam. Not sure about Neverwinter Nights:
 Enhanced Edition support.
 </td>
 </tr>
@@ -477,12 +477,21 @@ Enhanced Edition support.
 </tr>
 
 <tr>
+<td><a href="https://openrct2.org/">OpenRTC</a></td>
+<td>
+  <a href="https://steamdb.info/app/285330/">285330</a>
+</td>
+<td>GPLv3</td>
+<td>RollerCoaster Tycoon 1 scenarios should be loadable in RTC2</td>
+</tr>
+
+<tr>
 <td><a href="https://openrw.org/">OpenRW</a></td>
 <td>
   <a href="https://steamdb.info/app/12100/">12100</a>
 </td>
 <td>GPLv3</td>
-<td>GTA III!</td>
+<td>GTA III, GTA: Vice City potentially planned later</td>
 </tr>
 
 <tr>
@@ -504,12 +513,14 @@ Enhanced Edition support.
 <tr>
 <td><a href="https://gitlab.com/BlackPhrase/sugarbombengine">sugarbombengine</a></td>
 <td>
+  <a href="https://steamdb.info/app/22300/">22300</a>
   <a href="https://steamdb.info/app/22370/">22370</a>
   <a href="https://steamdb.info/app/22380/">22380</a>
+  <a href="https://steamdb.info/app/22490/">22490</a>
 </td>
 <td>GPLv3</td>
 <td>
-<a href="https://www.moddb.com/games/f3bfg">Fallout 3 + NV</a>. TODO: list all duplicate appids Bethesda used to release these games as well.
+<a href="https://www.moddb.com/games/f3bfg">Fallout 3 + NV</a>.
 </td>
 </tr>
 
