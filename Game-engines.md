@@ -326,7 +326,7 @@ Great list of potential candidates: https://osgameclones.com/ and https://en.wik
   <a href="https://steamdb.info/app/545210/">545210</a>
 </td>
 <td><a href="https://github.com/ja2-stracciatella/ja2-stracciatella#license">Public Domain/SFI-SCLA</a></td>
-<td>JA2: UB doesn't work.</td>
+<td>JA2: UB (and WF?) doesn't work.</td>
 </tr>
 
 <tr>
@@ -444,12 +444,12 @@ Enhanced Edition support.
 </tr>
 
 <tr>
-<td><a href="http://icculus.org/avp/">AVP</a></td>
+<td><a href="http://icculus.org/avp/">AVP</a>, <a href="https://github.com/gwattsforever/avp_GLES">avp_GLES</a></td>
 <td>
   <a href="https://steamdb.info/app/3730/">3730</a>
 </td>
 <td>Rebellion; non-commercial</td>
-<td>Git repo disappeared, but code dumps are still available</td>
+<td>Git repo disappeared, but code dumps are still available.</td>
 </tr>
 
 <tr>
