@@ -528,13 +528,13 @@ Caesar III. <a href="https://github.com/dalerank/caesaria-game">CaesarIA</a> is 
 </tr>
 
 <tr>
-<td><a href="https://github.com/jeff-1amstudios/OpenC1">OpenC1</a></td>
+<td><a href="http://1amstudios.com/projects/openc1/">OpenC1</a></td>
 <td>
   <a href="https://steamdb.info/app/282010/">282010</a>
 </td>
 <td><a href="https://github.com/jeff-1amstudios/OpenC1/blob/master/license.txt">Custom</a></td>
 <td>
-Carmageddon 1.
+Carmageddon 1, last update in Dec 2014 (working? finished?).
 </td>
 </tr>
 
