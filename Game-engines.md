@@ -560,6 +560,19 @@ Death Really. <a href=https://github.com/enriquesomolinos/DreeRally>DreeRally</a
 </td>
 </tr>
 
+<tr>
+<td><a href="http://opentomb.github.io/">OpenTomb</a></td>
+<td>
+  <a href="https://steamdb.info/app/224960/">224960</a>
+  <a href="https://steamdb.info/app/225300/">225300</a>
+  <a href="https://steamdb.info/app/225320/">225320</a>
+  <a href="https://steamdb.info/app/224980/">224980</a>
+  <a href="https://steamdb.info/app/225000/">225000</a>
+</td>
+<td>GPLv3</td>
+<td>Tomb Raider 1-5; seems close to being playable</td>
+</tr>
+
 <!--
 <tr>
 <td><a href="">Name of the project</a></td>
