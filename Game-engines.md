@@ -549,6 +549,16 @@ Steins;Gate.
 </td>
 </tr>
 
+<tr>
+<td><a href="https://github.com/urxp/drally">dRally</a></td>
+<td>
+  <a href="https://steamdb.info/app/358270/">358270</a>
+</td>
+<td>MIT</td>
+<td>
+Death Really. <a href=https://github.com/enriquesomolinos/DreeRally>DreeRally</a> (Public Domain) also available (compiles on Linux?)
+</td>
+</tr>
 
 <!--
 <tr>
