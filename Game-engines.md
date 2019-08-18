@@ -521,7 +521,7 @@ Enhanced Edition support.
 <td>
   <a href="https://steamdb.info/app/517790/">517790</a>
 </td>
-<td>AGPL-3.0</td>
+<td>AGPLv3</td>
 <td>
 Caesar III. <a href="https://github.com/dalerank/caesaria-game">CaesarIA</a> is also available, last updated in 2016.
 </td>
@@ -530,13 +530,25 @@ Caesar III. <a href="https://github.com/dalerank/caesaria-game">CaesarIA</a> is 
 <tr>
 <td><a href="https://github.com/jeff-1amstudios/OpenC1">OpenC1</a></td>
 <td>
-  <a href="https://steamdb.info/app/517790/">517790</a>
+  <a href="https://steamdb.info/app/282010/">282010</a>
 </td>
 <td><a href="https://github.com/jeff-1amstudios/OpenC1/blob/master/license.txt">Custom</a></td>
 <td>
 Carmageddon 1.
 </td>
 </tr>
+
+<tr>
+<td><a href="https://github.com/FGRE/steins-gate">FGRE</a></td>
+<td>
+  <a href="https://steamdb.info/app/412830/">412830</a>
+</td>
+<td>GPLv3</td>
+<td>
+Steins;Gate.
+</td>
+</tr>
+
 
 <!--
 <tr>
