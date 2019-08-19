@@ -573,6 +573,26 @@ Death Really. <a href=https://github.com/enriquesomolinos/DreeRally>DreeRally</a
 <td>Tomb Raider 1-5; seems close to being playable</td>
 </tr>
 
+<tr>
+<td><a href="http://clonekeenplus.sourceforge.net/compat.php">Commander Genius</a> (<a href="https://gitlab.com/Dringgstein/Commander-Genius">GitLab</a>)</td>
+<td>
+  <a href="https://steamdb.info/app/9180/">9180</a>
+  <a href="https://steamdb.info/app/356200/">356200</a>
+</td>
+<td>GPLv2</td>
+<td>Commander Keen. <a href="https://davidgow.net/keen/omnispeak.html">Omnispeak</a> is also available for episodes 4-6. Keen Dreams (delisted) already have native Linux port on Steam.
+</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/lethal-guitar/RigelEngine">Rigel Engine</a></td>
+<td>
+  <a href="https://steamdb.info/app/224960/">240180</a>
+</td>
+<td>GPLv2</td>
+<td>Duke Nukem II, delisted from Steam.</td>
+</tr>
+
 <!--
 <tr>
 <td><a href="">Name of the project</a></td>
