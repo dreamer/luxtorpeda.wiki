@@ -268,7 +268,7 @@ Great list of potential candidates: https://osgameclones.com/ and https://en.wik
 </tr>
 
 <tr>
-<td><a href="http://clonekeenplus.sourceforge.net/download.php">Commander Genius</a></td>
+<td><a href="http://clonekeenplus.sourceforge.net/compat.php">Commander Genius</a> (<a href="https://gitlab.com/Dringgstein/Commander-Genius">GitLab</a>)</td>
 <td>
   <a href="https://steamdb.info/app/9180/">9180</a>
   <a href="https://steamdb.info/app/2220/">2220</a>
@@ -276,9 +276,12 @@ Great list of potential candidates: https://osgameclones.com/ and https://en.wik
   <a href="https://steamdb.info/app/2240/">2240</a>
   <a href="https://steamdb.info/app/2250/">2250</a>
   <a href="https://steamdb.info/app/2260/">2260</a>
+  <a href="https://steamdb.info/app/356200/">356200</a>
 </td>
 <td>GPLv2</td>
-<td></td>
+<td>
+Commander Keen. <a href="https://davidgow.net/keen/omnispeak.html">Omnispeak</a> is also available for episodes 4-6. Keen Dreams (delisted) already have native Linux port on Steam.
+</td>
 </tr>
 
 <tr>
@@ -571,17 +574,6 @@ Death Really. <a href=https://github.com/enriquesomolinos/DreeRally>DreeRally</a
 </td>
 <td>GPLv3</td>
 <td>Tomb Raider 1-5; seems close to being playable</td>
-</tr>
-
-<tr>
-<td><a href="http://clonekeenplus.sourceforge.net/compat.php">Commander Genius</a> (<a href="https://gitlab.com/Dringgstein/Commander-Genius">GitLab</a>)</td>
-<td>
-  <a href="https://steamdb.info/app/9180/">9180</a>
-  <a href="https://steamdb.info/app/356200/">356200</a>
-</td>
-<td>GPLv2</td>
-<td>Commander Keen. <a href="https://davidgow.net/keen/omnispeak.html">Omnispeak</a> is also available for episodes 4-6. Keen Dreams (delisted) already have native Linux port on Steam.
-</td>
 </tr>
 
 <tr>
