@@ -229,6 +229,23 @@ needs <code>jansson</code>, <code>libzip</code>, and <code>libicu</code>
 </td>
 </tr>
 
+<tr>
+<td></td>
+<td>❌</td>
+<td><a href="https://github.com/adventuregamestudio/ags">AGS</a></td>
+<td>
+  <a href="https://steamdb.info/app/307580">307580</a>
+  <a href="https://steamdb.info/app/371800">371800</a>
+  <a href="https://steamdb.info/app/212050">212050</a>
+  <a href="https://steamdb.info/app/336130">336130</a>
+  <a href="https://steamdb.info/app/307570">307570</a>
+</td>
+<td>[Artistic License 2.0](https://github.com/adventuregamestudio/ags/blob/master/License.txt)</td>
+<td>
+  <a href="https://github.com/dreamer/luxtorpeda/issues/8">#8</a>; TODO: add more app ids to the list, but only once confirmed that vanilla engine works with the game.
+</td>
+</tr>
+
 <!--
 <tr>
 <td></td> ← packaged?
