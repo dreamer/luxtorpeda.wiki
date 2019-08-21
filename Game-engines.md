@@ -180,8 +180,11 @@ Rough priorities:
 <td>
   <a href="https://steamdb.info/app/273620">273620</a>
 </td>
-<td>Volition</td>
-<td>Non-libre, non-commercial license. Probably ok to be distributed, but needs to be investigated; <a href="https://github.com/dreamer/luxtorpeda/issues/7">#7</a></td>
+<td><a href="https://github.com/scp-fs2open/fs2open.github.com/blob/master/COPYING">Volition</a></td>
+<td>
+  Non-libre, non-commercial license. Probably ok to be distributed, but needs to be investigated;
+  <a href="https://github.com/dreamer/luxtorpeda/issues/7">#7</a>
+</td>
 </tr>
 
 <tr>
@@ -240,9 +243,12 @@ needs <code>jansson</code>, <code>libzip</code>, and <code>libicu</code>
   <a href="https://steamdb.info/app/336130">336130</a>
   <a href="https://steamdb.info/app/307570">307570</a>
 </td>
-<td>[Artistic License 2.0](https://github.com/adventuregamestudio/ags/blob/master/License.txt)</td>
 <td>
-  <a href="https://github.com/dreamer/luxtorpeda/issues/8">#8</a>; TODO: add more app ids to the list, but only once confirmed that vanilla engine works with the game.
+  <a href="https://github.com/adventuregamestudio/ags/blob/master/License.txt">Artistic License 2.0</a>
+</td>
+<td>
+  <a href="https://github.com/dreamer/luxtorpeda/issues/8">#8</a>;
+  TODO: add more app ids to the list, but only once confirmed that vanilla engine works with the game.
 </td>
 </tr>
 
@@ -265,6 +271,8 @@ needs <code>jansson</code>, <code>libzip</code>, and <code>libicu</code>
 ## Open Source
 
 Great list of potential candidates: https://osgameclones.com/ and https://en.wikipedia.org/wiki/List_of_open-source_video_games
+
+If an engine already has a [package request issue](https://github.com/dreamer/luxtorpeda/issues?q=is%3Aissue+is%3Aopen+label%3A%22package+request%22), then add a link in "Comments" column.
 
 *Append new entries at the end of the table; links to source code and steamdb are essential.*
 
