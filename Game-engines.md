@@ -337,6 +337,17 @@ Commander Keen. <a href="https://davidgow.net/keen/omnispeak.html">Omnispeak</a>
 <td>Fallout 2 doesn't work completely yet. Fallout 1 is planned after release.</td>
 </tr>
 
+
+<tr>
+<td><a href="https://wiki.eduke32.com/wiki/Main_Page">eduke32</a></td>
+<td>
+  <a href="https://steamdb.info/app/359850/">359850</a>
+</td>
+<td>GPLv2</td>
+<td>Uses SVN, but SVN Git is avialable. Other games may be lurking that use this engine.</td>
+</tr>
+
+
 <tr>
 <td><a href="https://github.com/ec-/Quake3e">q3e</a></td>
 <td>
