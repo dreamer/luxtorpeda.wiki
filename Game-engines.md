@@ -107,14 +107,16 @@ Rough priorities:
 </tr>
 
 <tr>
-<td></td>
+<td>✅</td>
 <td>❌</td>
 <td><a href="https://github.com/OpenMW/openmw">OpenMW</a></td>
 <td>
   <a href="https://steamdb.info/app/22320/">22320</a>
 </td>
 <td><a href="https://github.com/OpenMW/openmw/blob/master/LICENSE">GPLv3</a></td>
-<td><a href="https://github.com/dreamer/luxtorpeda/issues/13">#13</a>; waiting for GitLab CI timeouts to be resolved</td>
+<td>
+<a href="https://github.com/dreamer/luxtorpeda/issues/13">#13</a>; Game works, but some things need to be fixed before being "officially" supported - e.g. we're missing GUI launcher, some binaries are unstripped, initial configuration needs to be generated using OpenMW tools, etc.
+</td>
 </tr>
 
 <tr>
