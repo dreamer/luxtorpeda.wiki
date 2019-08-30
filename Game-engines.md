@@ -615,6 +615,15 @@ Death Really. <a href=https://github.com/enriquesomolinos/DreeRally>DreeRally</a
 </tr>
 
 <tr>
+<td><a href="https://github.com/XProger/OpenLara">OpenLara</a></td>
+<td>
+  <a href="https://steamdb.info/app/224960/">224960</a>
+</td>
+<td>BSD 2-Clause</td>
+<td>Tomb Raider 1; maybe others as well; if it uses code from OpenTomb</td>
+</tr>
+
+<tr>
 <td><a href="https://github.com/lethal-guitar/RigelEngine">Rigel Engine</a></td>
 <td>
   <a href="https://steamdb.info/app/224960/">240180</a>
@@ -624,7 +633,7 @@ Death Really. <a href=https://github.com/enriquesomolinos/DreeRally>DreeRally</a
 </tr>
 
 <tr>
-<td><a href="">https://github.com/cyxx/rawgl</a></td>
+<td><a href="https://github.com/cyxx/rawgl">cyxx/rawgl</a></td>
 <td>
   <a href="https://steamdb.info/app/233550/">233550</a>
 </td>
