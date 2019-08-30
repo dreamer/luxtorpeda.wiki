@@ -659,6 +659,17 @@ Death Really. <a href=https://github.com/enriquesomolinos/DreeRally>DreeRally</a
 </td>
 </tr>
 
+<tr>
+<td><a href="https://github.com/dkodnik/homeworld">dkodnik/homeworld</a></td>
+<td>
+  <a href="https://steamdb.info/app/244160/">244160</a>
+</td>
+<td>Relic</td>
+<td>
+Homeworld (Classic); initial Linux SDL port based on old RDN code release
+</td>
+</tr>
+
 <!--
 <tr>
 <td><a href="">Name of the project</a></td>
