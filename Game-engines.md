@@ -184,8 +184,8 @@ Rough priorities:
 </td>
 <td><a href="https://github.com/scp-fs2open/fs2open.github.com/blob/master/COPYING">Volition</a></td>
 <td>
+  <a href="https://github.com/dreamer/luxtorpeda/issues/7">#7</a>;
   Non-libre, non-commercial license. Probably ok to be distributed, but needs to be investigated;
-  <a href="https://github.com/dreamer/luxtorpeda/issues/7">#7</a>
 </td>
 </tr>
 
@@ -212,7 +212,10 @@ needs <code>jansson</code>, <code>libzip</code>, and <code>libicu</code>
   <a href="https://store.steampowered.com/app/65540/">65540</a>
 </td>
 <td>MIT</td>
-<td>Not playable yet. Needs <code>libicu</code> and several other libraries.</td>
+<td>
+<a href="https://github.com/dreamer/luxtorpeda/issues/1">#1</a>;
+Not playable yet. Needs <code>libicu</code> and several other libraries.
+</td>
 </tr>
 
 <tr>
@@ -453,7 +456,10 @@ Enhanced Edition support.
   <a href="https://steamdb.info/app/371180/">371180</a>
 </td>
 <td><a href="https://maniacsvault.net/ecwolf/wiki/Source_code">GPL</a></td>
-<td>Uses mercurial.</td>
+<td>
+  <a href="https://github.com/dreamer/luxtorpeda/issues/19">#19</a>;
+  Uses mercurial.
+</td>
 </tr>
 
 <tr>
@@ -639,6 +645,18 @@ Death Really. <a href=https://github.com/enriquesomolinos/DreeRally>DreeRally</a
 </td>
 <td>None</td>
 <td>Another World/Out of This World engine reimplementation</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/nukeykt/NBlood">NBlood</a></td>
+<td>
+  <a href="https://steamdb.info/app/1010750/">1010750</a>
+</td>
+<td>???</td>
+<td>
+  <a href="https://github.com/dreamer/luxtorpeda/issues/20">#20</a>;
+  Blood port based on EDuke32; Unknown license
+</td>
 </tr>
 
 <!--
