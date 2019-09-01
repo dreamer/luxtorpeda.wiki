@@ -238,7 +238,7 @@ Not playable yet. Needs <code>libicu</code> and several other libraries.
 </tr>
 
 <tr>
-<td></td>
+<td>✅</td>
 <td>❌</td>
 <td><a href="https://github.com/adventuregamestudio/ags">AGS</a></td>
 <td>
@@ -253,6 +253,7 @@ Not playable yet. Needs <code>libicu</code> and several other libraries.
 </td>
 <td>
   <a href="https://github.com/dreamer/luxtorpeda/issues/8">#8</a>;
+  Initial version packaged, but was not proved to work with any game yet;
   TODO: add more app ids to the list, but only once confirmed that vanilla engine works with the game.
 </td>
 </tr>
