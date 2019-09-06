@@ -35,10 +35,11 @@ TODO Create separate page describing initial Docker setup; until then following 
     * `.gitlab-ci.yml` - CI configuration, that will automatically build and publish your package using GitLab CI
     * `env.sh` - environment variables, that are sourced in relevant shell scripts
     * `index.html` - html template page for this package; it will be automatically deployed with your package (for human consumption)
+    * `manifests/*` - json template files describing how to run this game
 
     Commit these files:
 
-       $ git add .gitlab-ci.yml env.sh index.html
+       $ git add .gitlab-ci.yml env.sh index.html manifests
        $ git commit -m "Bootstrap the package"
 
     Run `./lint.sh` to verify if your package is in good state so far:
@@ -74,13 +75,47 @@ TODO Create separate page describing initial Docker setup; until then following 
      * Faster CI builds
      * We can use it for patch management (in case we need to modify sources a bit to make them work with Steam)
 
+5. Provide build instructions in file `build.sh` - this script will be used by CI to build our package.
+   You can test build process on your computer with script `run-build.sh`.
 
-5. TODO: describe; create repo on GitLab, set it as origin and push (perhaps this should happen before step 4 to make it easier to handle relative submodules)
+   TODO: describe where to put resulting files; TODO article about setting up Docker;
+   TODO: make adnotation about dependencies not included in docker image
 
-6. TODO: describe: fill the `build.sh` with build instructions; make adnotation about dependencies not included in docker image
+6. Once you can easily rebuild the package, we need to include information describing how to run it.
+   Edit relevant json file in `manifests/` directory. You need to update these lines:
 
-7. TODO: describe: `run-build.sh` to test build your package locally
+       "commands": [
+               {
+                       "match_cmd": ".*",
+                       "cmd": "",
+                       "args": []
+               }
+       ]
 
-8. TODO: push to GitLab to test if it builds on CI (time and disk quotas and artifact handling cannot be 100% tested locally)
+    `match_cmd`: this field contains regular expression (Rust syntax), which will be matched against
+    original command invoked by Steam when running the game. Some titles include more than one
+    programs (e.g. main game and settings application) - this regex is used to select the proper command
+    to replace the original one. If game does not use Steam launcher UI, then you can leave value `.*` in here.
+
+    `cmd`: either name of the binary we just compiled or launcher script that was included in the package. Example:
+
+       "cmd": "./opengame.sh",
+
+    `args`: table of additional parameters - sometimes it's easier to inject them here instead 
+    of writing launcher script. Example:
+
+       "args": ["-foo", "bar baz"]
+
+    Remember, Steam might append additional arguments when launching the game! They will be appended after `args`
+    defined in this file.
+
+    Once done, commit updated manifest file to repo; after successfull build it will be automatically
+    filled with build information and placed inside package file in proper location.
+
+7. TODO: invoke package.sh locally, place tarballs in cache, edit packages.json to sideload your package for testing purpose
+
+8. TODO: describe; create repo on GitLab, set it as origin and push
+
+9. TODO: push to GitLab to test if it builds on CI (time and disk quotas and artifact handling cannot be 100% tested locally)
 
 9. TODO: describe the workflow for submissions
