@@ -258,6 +258,20 @@ Not playable yet. Needs <code>libicu</code> and several other libraries.
 </td>
 </tr>
 
+<tr>
+<td>✅</td>
+<td>✅</td>
+<td><a href="https://github.com/yquake2/yquake2">yquake2</a></td>
+<td>
+  <a href="https://steamdb.info/app/2320/">2320</a>
+  <a href="https://steamdb.info/app/2330/">2330</a>
+  <a href="https://steamdb.info/app/2340/">2340</a>
+  <a href="https://steamdb.info/app/9130/">9130</a>
+</td>
+<td>GPLv2</td>
+<td>Only 2320 packaged so far.</td>
+</tr>
+
 <!--
 <tr>
 <td></td> ← packaged?
@@ -498,18 +512,6 @@ Enhanced Edition support.
 </td>
 <td>Rebellion; non-commercial</td>
 <td>Git repo disappeared, but code dumps are still available.</td>
-</tr>
-
-<tr>
-<td><a href="https://github.com/yquake2/yquake2">yquake2</a></td>
-<td>
-  <a href="https://steamdb.info/app/2320/">2320</a>
-  <a href="https://steamdb.info/app/2330/">2330</a>
-  <a href="https://steamdb.info/app/2340/">2340</a>
-  <a href="https://steamdb.info/app/9130/">9130</a>
-</td>
-<td>GPLv2</td>
-<td>"In comparison with the original client over 1.500 bugs were fixed."</td>
 </tr>
 
 <tr>
