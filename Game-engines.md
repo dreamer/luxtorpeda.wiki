@@ -671,6 +671,15 @@ Homeworld (Classic); initial Linux SDL port based on old RDN code release
 </td>
 </tr>
 
+<tr>
+<td><a href="https://github.com/OpenSWE1R/openswe1r">OpenSWE1R</a></td>
+<td>
+  <a href="https://steamdb.info/app/808910/">808910</a>
+</td>
+<td>GPLv2</td>
+<td>Star Wars Episode 1: Racer; reimplementation in progress</td>
+</tr>
+
 <!--
 <tr>
 <td><a href="">Name of the project</a></td>
