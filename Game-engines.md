@@ -269,7 +269,7 @@ Not playable yet. Needs <code>libicu</code> and several other libraries.
   <a href="https://steamdb.info/app/9130/">9130</a>
 </td>
 <td>GPLv2</td>
-<td>Only 2320 packaged so far.</td>
+<td>Only demo (9130) was not tested yet.</td>
 </tr>
 
 <!--
