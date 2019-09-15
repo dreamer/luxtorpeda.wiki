@@ -6,6 +6,9 @@
 3. [List of candidates](#list-of-candidates)
     1. [Open source](#open-source)
     2. [Closed source](#closed-source)
+    3. [Adobe Air](#adobe-air)
+    4. [Adobe Flash](#adobe-flash)
+    5. [Java](#java)
 4. [Other](#other)
 
 # Requirements and priorities
@@ -737,15 +740,73 @@ Lists of installers for closed source ports:
 </tbody>
 </table>
 
+## Adobe Air
+
+Some Steam games based on Adobe AIR https://pcgamingwiki.com/wiki/Engine:Adobe_AIR
+
+<table>
+<thead>
+<tr><th>Game</th><th>App IDs</th><th>Comments, links, etc…</th></tr>
+</thead>
+<tbody>
+
+<tr>
+<td>Bardbarian
+</td>
+<td><a href="https://steamdb.info/app/269490/">269490</a></td>
+<td>
+Runs terribly slow on Proton.
+</td>
+</tr>
+
+</tbody>
+</table>
+
+## Adobe Flash
+
+Some Steam games are made with Flash, and are bundled with a Flash Player. Adobe still has [Adobe Flash Player Projector (64-bit)](https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flash_player_sa_linux.x86_64.tar.gz) available, so it might be used. TODO: list the Steam AppIds of games that could be run this way. https://pcgamingwiki.com/wiki/Engine:Flash
+
+<table>
+<thead>
+<tr><th>Game</th><th>App IDs</th><th>Comments, links, etc…</th></tr>
+</thead>
+<tbody>
+
+<tr>
+<td>Samorost 2
+</td>
+<td><a href="https://steamdb.info/app/40721/">40721</a></td>
+<td>
+</td>
+</tr>
+
+</tbody>
+</table>
+
+## Java
+
+Some Steam games are made with Java, and are bundled with Java. TODO: list the AppIds of games that could be run this way. https://pcgamingwiki.com/wiki/Engine:LWJGL https://pcgamingwiki.com/wiki/Engine:LibGDX
+
+<table>
+<thead>
+<tr><th>Game</th><th>App IDs</th><th>Comments, links, etc…</th></tr>
+</thead>
+<tbody>
+
+<tr>
+<td>Slipstream
+</td>
+<td><a href="https://steamdb.info/app/732810/">732810</a></td>
+<td>
+</td>
+</tr>
+
+</tbody>
+</table>
+
 # Other
 
 List other suggestions here.
-
-* Some Steam games are made with Flash, and are bundled with a Flash Player. Adobe still has [Adobe Flash Player Projector (64-bit)](https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flash_player_sa_linux.x86_64.tar.gz) available, so it might be used. TODO: list the Steam AppIds of games that could be run this way. https://pcgamingwiki.com/wiki/Engine:Flash
-
-* Some Steam games based on Adobe AIR https://pcgamingwiki.com/wiki/Engine:Adobe_AIR
-
-* Some Steam games are made with Java, and are bundled with Java. TODO: list the AppIds of games that could be run this way. https://pcgamingwiki.com/wiki/Engine:LWJGL https://pcgamingwiki.com/wiki/Engine:LibGDX
 
 * Some Unity Games, especially Unity 4 when in comes to Windows, most notably [My Summer Car](https://steamcommunity.com/app/516750/discussions/2/154644705028276893/) and [Jalopy](https://steamcommunity.com/app/446020/discussions/0/135510669593970925/). More info on this [GamingOnLinux](https://www.gamingonlinux.com/wiki/Unity_Games_Working_On_Linux_(User_Ported)) and [PCGW](https://pcgamingwiki.com/wiki/Engine:Unity#Manually_port_the_game_to_Linux). 64-bit executables could potentially be used even for 32-bit games, as long as OpenGL and/or Vulkan (or OpenGL ES?) are supported. "Porting" from Mac depots could be option too. https://pcgamingwiki.com/wiki/Engine:LWJGL
 
