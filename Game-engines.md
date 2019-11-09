@@ -808,12 +808,12 @@ Some Steam games are made with Java, and are bundled with Java. TODO: list the A
 
 List other suggestions here.
 
-* Some Unity Games, especially Unity 4 when in comes to Windows, most notably [My Summer Car](https://steamcommunity.com/app/516750/discussions/2/154644705028276893/) and [Jalopy](https://steamcommunity.com/app/446020/discussions/0/135510669593970925/). More info on this [GamingOnLinux](https://www.gamingonlinux.com/wiki/Unity_Games_Working_On_Linux_(User_Ported)) and [PCGW](https://pcgamingwiki.com/wiki/Engine:Unity#Manually_port_the_game_to_Linux). 64-bit executables could potentially be used even for 32-bit games, as long as OpenGL and/or Vulkan (or OpenGL ES?) are supported. "Porting" from Mac depots could be option too. https://pcgamingwiki.com/wiki/Engine:LWJGL
+* Some Unity Games, especially Unity 4 when in comes to Windows, most notably [My Summer Car](https://steamcommunity.com/app/516750/discussions/2/154644705028276893/) and [Jalopy](https://steamcommunity.com/app/446020/discussions/0/135510669593970925/). More info on this [GamingOnLinux](https://www.gamingonlinux.com/wiki/Unity_Games_Working_On_Linux_(User_Ported)) and [PCGW](https://pcgamingwiki.com/wiki/Engine:Unity#Manually_port_the_game_to_Linux). 64-bit executables could potentially be used even for 32-bit games, as long as OpenGL and/or Vulkan (or OpenGL ES?) are supported. "Porting" from Mac depots could be option too. https://www.pcgamingwiki.com/wiki/Engine:Unity
 
-* More Ren'Py games (other than DDLC) with missing Linux build on Steam: https://pcgamingwiki.com/wiki/Engine:Ren%27Py 
+* More Ren'Py games (other than DDLC) with missing Linux build on Steam: https://pcgamingwiki.com/wiki/Engine:Ren%27Py
 
 * Some more candidates can be found by scouring through this list: https://steam.fandom.com/wiki/List_of_DRM-free_games and https://pcgamingwiki.com/wiki/The_Big_List_of_DRM-Free_Games_on_Steam
 
 * Steam games missing Linux ports with data from those other sources? https://www.gamingonlinux.com/wiki/Steam_Games_Missing_Linux_Ports
 
-* Other emulators for games that are bundling ROMs? E.g. https://steamdb.info/app/34270/depots/ (have Linux version)
+* Other emulators for games that are bundling ROMs? E.g. https://steamdb.info/app/34270/depots/ (has Linux version)
