@@ -685,6 +685,22 @@ Homeworld (Classic); initial Linux SDL port based on old RDN code release
 <td>Star Wars Episode 1: Racer; reimplementation in progress</td>
 </tr>
 
+<tr>
+<td><a href="">Raze</a></td>
+<td>
+  <a href="https://steamdb.info/app/359850/" >359850</a>
+<a href="https://steamdb.info/app/225140/" >225140</a>
+<a href="https://steamdb.info/app/1010750/" >1010750</a>
+<a href="https://steamdb.info/app/238070/" >238070</a>
+<a href="https://steamdb.info/app/225160/" >225160</a>
+<a href="https://steamdb.info/app/562860/" >562860</a>
+<a href="https://steamdb.info/app/565550/" >565550</a>
+</td>
+<td>GPL2</td>
+<td><a href='https://github.com/dreamer/luxtorpeda/issues/48'>#48</a>
+Fork of eDuke32 by people behind GZDoom, combining many Build engine games</td>
+</tr>
+
 <!--
 <tr>
 <td><a href="">Name of the project</a></td>
