@@ -342,6 +342,21 @@ Commander Keen. <a href="https://davidgow.net/keen/omnispeak.html">Omnispeak</a>
 </tr>
 
 <tr>
+<td><a href="https://github.com/skyjake/Doomsday-Engine">Doomsday</a></td>
+<td>
+    <a href="https://steamdb.info/app/2290/">2290</a>
+    <a href="https://steamdb.info/app/2290/">9160</a>
+    <a href="https://steamdb.info/app/2290/">2300</a>
+    <a href="https://steamdb.info/app/2290/">2280</a>
+    <a href="https://steamdb.info/app/2290/">2360</a>
+    <a href="https://steamdb.info/app/2290/">2370</a>
+    <a href="https://steamdb.info/app/2290/">2390</a>
+</td>
+<td>GPLv3/LGPLv3</td>
+<td>Issue <a href="#59">https://github.com/dreamer/luxtorpeda/issues/59</a></td>
+</tr>
+
+<tr>
 <td><a href="https://github.com/dxx-rebirth/dxx-rebirth/">dxx-rebirth</a></td>
 <td>
   <a href="https://steamdb.info/app/273570/">273570</a>
