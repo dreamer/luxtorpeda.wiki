@@ -353,7 +353,7 @@ Commander Keen. <a href="https://davidgow.net/keen/omnispeak.html">Omnispeak</a>
     <a href="https://steamdb.info/app/2290/">2390</a>
 </td>
 <td>GPLv3/LGPLv3</td>
-<td>Issue <a href="#59">https://github.com/dreamer/luxtorpeda/issues/59</a></td>
+<td><a href="https://github.com/dreamer/luxtorpeda/issues/59">#59</a></td>
 </tr>
 
 <tr>
