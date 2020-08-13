@@ -471,12 +471,13 @@ Commander Keen. <a href="https://davidgow.net/keen/omnispeak.html">Omnispeak</a>
   <a href="https://steamdb.info/app/32370/">32370</a>
   <a href="https://steamdb.info/app/47810/">47810</a>
   <a href="https://steamdb.info/app/47900/">47900</a>
+  <a href="https://steamdb.info/app/704450/">704450</a
   <a href="https://steamdb.info/app/208580/">208580</a>
   <a href="https://steamdb.info/app/1238040/">1238040</a>
 </td>
 <td>GPLv3</td>
 <td>
-Games don't work completely yet. Neverwinter Nights 2 is longer available to buy from Steam. Not sure about Neverwinter Nights: Enhanced Edition support.
+Games don't work completely yet. Neverwinter Nights 2 is longer available to buy from Steam.
 </td>
 </tr>
 
