@@ -6,9 +6,10 @@
 3. [List of candidates](#list-of-candidates)
     1. [Open source](#open-source)
     2. [Closed source](#closed-source)
-    3. [Adobe Air](#adobe-air)
-    4. [Adobe Flash](#adobe-flash)
-    5. [Java](#java)
+    3. [Games not published on Steam](#games-not-published-on-steam)
+    4. [Adobe Air](#adobe-air)
+    5. [Adobe Flash](#adobe-flash)
+    6. [Java](#java)
 4. [Other](#other)
 
 # Requirements and priorities
@@ -770,6 +771,10 @@ Lists of installers for closed source ports:
 
 </tbody>
 </table>
+
+## Games not published on Steam
+
+- [Heavy Metal: F.A.K.K. 2](https://github.com/Sporesirius/fakk2)
 
 ## Adobe Air
 
