@@ -846,7 +846,7 @@ Runs terribly slow on Proton.
 
 ## Adobe Flash
 
-Some Steam games are made with Flash, and are bundled with a Flash Player. Adobe still has [Adobe Flash Player Projector (64-bit)](https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flash_player_sa_linux.x86_64.tar.gz) available, so it might be used. TODO: list the Steam AppIds of games that could be run this way. https://pcgamingwiki.com/wiki/Engine:Flash
+Some Steam games are made with Flash, and are bundled with a Flash Player. Adobe still has [Adobe Flash Player Projector (64-bit)](https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flash_player_sa_linux.x86_64.tar.gz) available, so it might be used. A FOSS re-implementation <a href="https://github.com/ruffle-rs/ruffle">like Ruffle</a> could also be used. TODO: list the Steam AppIds of games that could be run this way. https://pcgamingwiki.com/wiki/Engine:Flash
 
 <table>
 <thead>
