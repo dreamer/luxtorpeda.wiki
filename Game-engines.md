@@ -717,6 +717,24 @@ Homeworld (Classic); initial Linux SDL port based on old RDN code release
 Fork of eDuke32 by people behind GZDoom, combining many Build engine games</td>
 </tr>
 
+<tr>
+<td><a href="https://github.com/MaKiPL/OpenVIII-monogame">OpenVIII</a></td>
+<td>
+  <a href="https://steamdb.info/app/39150/">639150</a>
+</td>
+<td>MIT</td>
+<td>Final Fantasy VIII</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/jtrfp/terminal-recall">terminal-recall</a></td>
+<td>
+  <a href="https://steamdb.info/app/358370/">358370</a>
+</td>
+<td>Apache 2.0</td>
+<td>Terminal Velocity (available on Steam) and Fury3 (not available on Steam)</td>
+</tr>
+
 <!--
 <tr>
 <td><a href="">Name of the project</a></td>
