@@ -793,6 +793,13 @@ Lists of installers for closed source ports:
 ## Games not published on Steam
 
 - [Heavy Metal: F.A.K.K. 2](https://github.com/Sporesirius/fakk2)
+- [Jazz Jackrabbit 2](https://github.com/deathkiller/jazz2)
+- [Prince of Persia](https://github.com/NagyD/SDLPoP)
+- [The Elder Scrolls: Arena](https://github.com/afritz1/OpenTESArena/)
+- [The Elder Scrolls II: Daggerfall](https://github.com/Interkarma/daggerfall-unity)
+
+- [Bioware's Infinity Engine games](https://github.com/gemrb/gemrb)
+- [Early Westwood games](https://github.com/TheAssemblyArmada/Vanilla-Conquer) - Might get support for the C&C Remastered Collection (available on Steam) in the future.
 
 ## Adobe Air
 
