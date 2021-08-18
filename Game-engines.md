@@ -735,6 +735,27 @@ Fork of eDuke32 by people behind GZDoom, combining many Build engine games</td>
 <td>Terminal Velocity (available on Steam) and Fury3 (not available on Steam)</td>
 </tr>
 
+<tr>
+<td><a href="https://m210.duke4.net/">BuildGDX</a></td>
+<td>
+  <a href="https://steamdb.info/app/225140/">225140</a>
+  <a href="https://steamdb.info/app/225160/">225160</a>
+  <a href="https://steamdb.info/app/238070/">238070</a>
+  <a href="https://steamdb.info/app/299030/">299030</a>
+  <a href="https://steamdb.info/app/359850/">359850</a>
+  <a href="https://steamdb.info/app/434050/">434050</a>
+  <a href="https://steamdb.info/app/565550/">565550</a>
+  <a href="https://steamdb.info/app/580940/">580940</a>
+  <a href="https://steamdb.info/app/1010750/">1010750</a>
+  <a href="https://steamdb.info/app/1260020/">1260020</a>
+  <a href="https://steamdb.info/app/1655410/">1655410</a>
+  <a href="https://steamdb.info/app/1655430/">1655430</a>
+</td>
+<td>???</td>
+<td>Blood, Duke Nukem 3D, Shadow Warrior, Powerslave/Exhumed, Redneck Rampage, Redneck Rampage Rides Again, Witchaven, Witchaven II, TekWar, Legend of the Seven Paladins. <a href="https://github.com/dreamer/luxtorpeda/issues/75">Package request issue</a>, <a href="https://gitlab.com/users/m210/projects">GitLab</a>.</td>
+</tr>
+
+
 <!--
 <tr>
 <td><a href="">Name of the project</a></td>
