@@ -736,7 +736,7 @@ Fork of eDuke32 by people behind GZDoom, combining many Build engine games</td>
 </tr>
 
 <tr>
-<td><a href="https://m210.duke4.net/">BuildGDX</a></td>
+<td><a href="https://gitlab.com/users/m210/projects">BuildGDX</a></td>
 <td>
   <a href="https://steamdb.info/app/225140/">225140</a>
   <a href="https://steamdb.info/app/225160/">225160</a>
@@ -752,7 +752,7 @@ Fork of eDuke32 by people behind GZDoom, combining many Build engine games</td>
   <a href="https://steamdb.info/app/1655430/">1655430</a>
 </td>
 <td>???</td>
-<td><a href="https://github.com/dreamer/luxtorpeda/issues/75">#75</a>; Blood, Duke Nukem 3D, Shadow Warrior, Powerslave/Exhumed, Redneck Rampage, Redneck Rampage Rides Again, Witchaven, Witchaven II, TekWar, Legend of the Seven Paladins. <a href="https://gitlab.com/users/m210/projects">GitLab</a>.</td>
+<td><a href="https://github.com/dreamer/luxtorpeda/issues/75">#75</a>; Blood, Duke Nukem 3D, Shadow Warrior, Powerslave/Exhumed, Redneck Rampage, Redneck Rampage Rides Again, Witchaven, Witchaven II, TekWar, Legend of the Seven Paladins. <a href="https://m210.duke4.net/">Homepage</a>.</td>
 </tr>
 
 
