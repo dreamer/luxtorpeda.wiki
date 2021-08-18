@@ -713,7 +713,7 @@ Homeworld (Classic); initial Linux SDL port based on old RDN code release
 <a href="https://steamdb.info/app/565550/" >565550</a>
 </td>
 <td>GPL2</td>
-<td><a href='https://github.com/dreamer/luxtorpeda/issues/48'>#48</a>
+<td><a href='https://github.com/dreamer/luxtorpeda/issues/48'>#48</a>;
 Fork of eDuke32 by people behind GZDoom, combining many Build engine games</td>
 </tr>
 
@@ -723,7 +723,7 @@ Fork of eDuke32 by people behind GZDoom, combining many Build engine games</td>
   <a href="https://steamdb.info/app/39150/">639150</a>
 </td>
 <td>MIT</td>
-<td>Final Fantasy VIII</td>
+<td><a href="https://github.com/dreamer/luxtorpeda/issues/40">#40</a>; Final Fantasy VIII.</td>
 </tr>
 
 <tr>
@@ -732,7 +732,7 @@ Fork of eDuke32 by people behind GZDoom, combining many Build engine games</td>
   <a href="https://steamdb.info/app/358370/">358370</a>
 </td>
 <td>Apache 2.0</td>
-<td>Terminal Velocity (available on Steam) and Fury3 (not available on Steam)</td>
+<td><a href="https://github.com/dreamer/luxtorpeda/issues/25">#25</a>; Terminal Velocity (available on Steam) and Fury3 (not available on Steam). </td>
 </tr>
 
 <tr>
@@ -752,7 +752,7 @@ Fork of eDuke32 by people behind GZDoom, combining many Build engine games</td>
   <a href="https://steamdb.info/app/1655430/">1655430</a>
 </td>
 <td>???</td>
-<td>Blood, Duke Nukem 3D, Shadow Warrior, Powerslave/Exhumed, Redneck Rampage, Redneck Rampage Rides Again, Witchaven, Witchaven II, TekWar, Legend of the Seven Paladins. <a href="https://github.com/dreamer/luxtorpeda/issues/75">Package request issue</a>, <a href="https://gitlab.com/users/m210/projects">GitLab</a>.</td>
+<td><a href="https://github.com/dreamer/luxtorpeda/issues/75">#75</a>; Blood, Duke Nukem 3D, Shadow Warrior, Powerslave/Exhumed, Redneck Rampage, Redneck Rampage Rides Again, Witchaven, Witchaven II, TekWar, Legend of the Seven Paladins. <a href="https://gitlab.com/users/m210/projects">GitLab</a>.</td>
 </tr>
 
 
