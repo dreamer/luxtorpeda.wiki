@@ -821,6 +821,7 @@ Lists of installers for closed source ports:
 
 - [Bioware's Infinity Engine games](https://github.com/gemrb/gemrb)
 - [Early Westwood games](https://github.com/TheAssemblyArmada/Vanilla-Conquer) - Might get support for the C&C Remastered Collection (available on Steam) in the future.
+- [EA Pacific 3D RTS games](https://github.com/OpenSAGE/OpenSAGE)
 
 ## Adobe Air
 
