@@ -654,7 +654,7 @@ Death Really. <a href=https://github.com/enriquesomolinos/DreeRally>DreeRally</a
 <tr>
 <td><a href="https://github.com/lethal-guitar/RigelEngine">Rigel Engine</a></td>
 <td>
-  <a href="https://steamdb.info/app/224960/">240180</a>
+  <a href="https://steamdb.info/app/240180/">240180</a>
 </td>
 <td>GPLv2</td>
 <td>Duke Nukem II, delisted from Steam.</td>
