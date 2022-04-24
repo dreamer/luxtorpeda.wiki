@@ -441,7 +441,7 @@ Commander Keen. <a href="https://davidgow.net/keen/omnispeak.html">Omnispeak</a>
   <a href="https://steamdb.info/app/2310/">2310</a>
 </td>
 <td>GPLv2</td>
-<td>For SP. Uses SVN :(</td>
+<td>For SP. <s>Uses SVN :(</s>. Darkplaces moved to <a href="https://github.com/DarkPlacesEngine/darkplaces">github</a> on 2021-10-02</td>
 </tr>
 
 <tr>
